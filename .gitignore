@@ -1,0 +1,28 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local runtime SQLite databases
+*.sqlite
+*.sqlite3
+**/data/
+
+# Node & build artifacts (prebuilt dist/ and models/*.glb can stay or be rebuilt via npm run build)
+web_twin/node_modules/
+web_twin/android/.gradle/
+web_twin/android/build/
+web_twin/android/app/build/
+web_twin/android/local.properties
+
+# HPC logs
+hpc/logs/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

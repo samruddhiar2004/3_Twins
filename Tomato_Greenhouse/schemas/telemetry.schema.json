@@ -1,0 +1,502 @@
+{
+  "$defs": {
+    "Daily": {
+      "additionalProperties": false,
+      "properties": {
+        "day": {
+          "format": "date",
+          "title": "Day",
+          "type": "string"
+        },
+        "tmin_c": {
+          "maximum": 55,
+          "minimum": -10,
+          "title": "Tmin C",
+          "type": "number"
+        },
+        "tmax_c": {
+          "maximum": 65,
+          "minimum": -10,
+          "title": "Tmax C",
+          "type": "number"
+        },
+        "coverage_pct": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Coverage Pct",
+          "type": "number"
+        },
+        "eto_mm": {
+          "anyOf": [
+            {
+              "maximum": 25,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Eto Mm"
+        },
+        "effective_rain_mm": {
+          "anyOf": [
+            {
+              "maximum": 300,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Effective Rain Mm"
+        },
+        "leaf_wet_hours": {
+          "anyOf": [
+            {
+              "maximum": 24,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Leaf Wet Hours"
+        },
+        "wet_mean_temp_c": {
+          "anyOf": [
+            {
+              "maximum": 60,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Wet Mean Temp C"
+        },
+        "late_blight_consecutive_hours": {
+          "anyOf": [
+            {
+              "maximum": 24,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Late Blight Consecutive Hours"
+        },
+        "rh85_hours": {
+          "anyOf": [
+            {
+              "maximum": 24,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rh85 Hours"
+        },
+        "radiation_mj_m2": {
+          "anyOf": [
+            {
+              "maximum": 45,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Radiation Mj M2"
+        },
+        "mean_day_vpd_kpa": {
+          "anyOf": [
+            {
+              "maximum": 8,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mean Day Vpd Kpa"
+        }
+      },
+      "required": [
+        "day",
+        "tmin_c",
+        "tmax_c",
+        "coverage_pct"
+      ],
+      "title": "Daily",
+      "type": "object"
+    },
+    "Scout": {
+      "additionalProperties": false,
+      "properties": {
+        "observed_at": {
+          "format": "date-time",
+          "title": "Observed At",
+          "type": "string"
+        },
+        "plants": {
+          "maximum": 10000,
+          "minimum": 1,
+          "title": "Plants",
+          "type": "integer"
+        },
+        "fruit_borer_eggs": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fruit Borer Eggs"
+        },
+        "fruit_borer_larvae": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fruit Borer Larvae"
+        },
+        "fruits_examined": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fruits Examined"
+        },
+        "fruits_borer_damaged": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fruits Borer Damaged"
+        },
+        "active_tuta_mines": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Active Tuta Mines"
+        },
+        "whitefly_per_leaf": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Whitefly Per Leaf"
+        },
+        "thrips_per_flower": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Thrips Per Flower"
+        },
+        "mites_per_leaflet": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mites Per Leaflet"
+        },
+        "symptoms": {
+          "items": {
+            "enum": [
+              "damping_off",
+              "early_blight",
+              "late_blight",
+              "leaf_curl",
+              "wilt",
+              "powdery_mildew",
+              "leaf_mould",
+              "grey_mould",
+              "septoria",
+              "bacterial_spot",
+              "fruit_rot",
+              "mosaic",
+              "root_gall",
+              "blossom_end_rot",
+              "cracking",
+              "sunscald"
+            ],
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Symptoms",
+          "type": "array"
+        }
+      },
+      "required": [
+        "observed_at",
+        "plants"
+      ],
+      "title": "Scout",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "event_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,96}$",
+      "title": "Event Id",
+      "type": "string"
+    },
+    "device_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,96}$",
+      "title": "Device Id",
+      "type": "string"
+    },
+    "field_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,96}$",
+      "title": "Field Id",
+      "type": "string"
+    },
+    "system": {
+      "enum": [
+        "open_field",
+        "greenhouse"
+      ],
+      "title": "System",
+      "type": "string"
+    },
+    "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "air_temp_c": {
+      "maximum": 65,
+      "minimum": -10,
+      "title": "Air Temp C",
+      "type": "number"
+    },
+    "rh_pct": {
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Rh Pct",
+      "type": "number"
+    },
+    "soil_vwc_15": {
+      "anyOf": [
+        {
+          "maximum": 0.8,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Soil Vwc 15"
+    },
+    "soil_vwc_30": {
+      "anyOf": [
+        {
+          "maximum": 0.8,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Soil Vwc 30"
+    },
+    "root_ec_ds_m": {
+      "anyOf": [
+        {
+          "maximum": 30,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Root Ec Ds M"
+    },
+    "leaf_temp_c": {
+      "anyOf": [
+        {
+          "maximum": 75,
+          "minimum": -10,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Leaf Temp C"
+    },
+    "leaf_wet": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Leaf Wet"
+    },
+    "observed_stage": {
+      "anyOf": [
+        {
+          "enum": [
+            "establishment",
+            "vegetative",
+            "flowering",
+            "fruit_set",
+            "fruit_enlargement",
+            "harvest"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Observed Stage"
+    },
+    "fruit_load_per_plant": {
+      "anyOf": [
+        {
+          "maximum": 1000,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Fruit Load Per Plant"
+    },
+    "canopy_height_cm": {
+      "anyOf": [
+        {
+          "maximum": 1200,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Canopy Height Cm"
+    },
+    "daily": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Daily"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "scouting": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Scout"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "event_id",
+    "device_id",
+    "field_id",
+    "system",
+    "timestamp",
+    "air_temp_c",
+    "rh_pct"
+  ],
+  "title": "Telemetry",
+  "type": "object"
+}

@@ -1,0 +1,11 @@
+pest,stage,unit,threshold,type,engine
+Helicoverpa,flowering-harvest,eggs/15 plants,8,published ETL,yes
+Helicoverpa,flowering-harvest,larvae/plant,1,published ETL,yes
+Helicoverpa,fruiting,percent fruit damage,2,published ETL,yes
+Tuta,all,active mines/sample,1,provisional,yes
+whitefly,nursery/vegetative,adults/leaf,1,provisional,yes
+thrips,flowering,thrips/flower,2,provisional,yes
+mites,vegetative-harvest,motile/leaflet,2,provisional,yes
+aphids,nursery-vegetative,percent plants colonized,10,provisional,manual
+Spodoptera,vegetative-fruit,egg mass,1,provisional,manual
+Liriomyza,vegetative,active mines,first detection,provisional,manual

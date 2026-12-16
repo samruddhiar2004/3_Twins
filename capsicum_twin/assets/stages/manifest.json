@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "greenhouse",
+    "stage": "establishment",
+    "file": "assets/stages/greenhouse_establishment.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "greenhouse",
+    "stage": "vegetative",
+    "file": "assets/stages/greenhouse_vegetative.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "greenhouse",
+    "stage": "flowering",
+    "file": "assets/stages/greenhouse_flowering.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "greenhouse",
+    "stage": "fruit_set",
+    "file": "assets/stages/greenhouse_fruit_set.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "greenhouse",
+    "stage": "fruit_fill",
+    "file": "assets/stages/greenhouse_fruit_fill.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "greenhouse",
+    "stage": "harvest",
+    "file": "assets/stages/greenhouse_harvest.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "mixed cultivar illustration"
+  },
+  {
+    "mode": "open_field",
+    "stage": "establishment",
+    "file": "assets/stages/open_field_establishment.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "open_field",
+    "stage": "vegetative",
+    "file": "assets/stages/open_field_vegetative.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "open_field",
+    "stage": "flowering",
+    "file": "assets/stages/open_field_flowering.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "open_field",
+    "stage": "fruit_set",
+    "file": "assets/stages/open_field_fruit_set.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "open_field",
+    "stage": "fruit_fill",
+    "file": "assets/stages/open_field_fruit_fill.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "green immature fruit or foliage"
+  },
+  {
+    "mode": "open_field",
+    "stage": "harvest",
+    "file": "assets/stages/open_field_harvest.jpg",
+    "source": "AI-generated photorealistic illustration; not field evidence",
+    "color": "mixed cultivar illustration"
+  }
+]

@@ -1,0 +1,1145 @@
+week,tank,product,g_per_event_500m2,events_week,kg_product_per_500m2_week,kg_N_per_500m2_week,kg_P2O5_per_500m2_week,kg_K2O_per_500m2_week,status
+1,A,Calcium nitrate,700,0,0.0,0.0,0.0,0.0,reference_review_only
+1,A,Potassium nitrate 13:0:46,400,0,0.0,0.0,0.0,0.0,reference_review_only
+1,A,Fe EDTA or sulphate,20,0,0.0,0.0,0.0,0.0,reference_review_only
+1,B,MAP 12:61:0,300,0,0.0,0.0,0.0,0.0,reference_review_only
+1,B,SOP 0:0:50,700,0,0.0,0.0,0.0,0.0,reference_review_only
+1,B,Magnesium sulphate,700,0,0.0,0.0,0.0,0.0,reference_review_only
+1,B,Manganese sulphate,5,0,0.0,0.0,0.0,0.0,reference_review_only
+1,B,Zinc sulphate,3,0,0.0,0.0,0.0,0.0,reference_review_only
+1,B,Copper sulphate,3,0,0.0,0.0,0.0,0.0,reference_review_only
+1,B,Sodium molybdate,1,0,0.0,0.0,0.0,0.0,reference_review_only
+1,B,Borax,3,0,0.0,0.0,0.0,0.0,reference_review_only
+2,A,Calcium nitrate,700,0,0.0,0.0,0.0,0.0,reference_review_only
+2,A,Potassium nitrate 13:0:46,400,0,0.0,0.0,0.0,0.0,reference_review_only
+2,A,Fe EDTA or sulphate,20,0,0.0,0.0,0.0,0.0,reference_review_only
+2,B,MAP 12:61:0,300,0,0.0,0.0,0.0,0.0,reference_review_only
+2,B,SOP 0:0:50,700,0,0.0,0.0,0.0,0.0,reference_review_only
+2,B,Magnesium sulphate,700,0,0.0,0.0,0.0,0.0,reference_review_only
+2,B,Manganese sulphate,5,0,0.0,0.0,0.0,0.0,reference_review_only
+2,B,Zinc sulphate,3,0,0.0,0.0,0.0,0.0,reference_review_only
+2,B,Copper sulphate,3,0,0.0,0.0,0.0,0.0,reference_review_only
+2,B,Sodium molybdate,1,0,0.0,0.0,0.0,0.0,reference_review_only
+2,B,Borax,3,0,0.0,0.0,0.0,0.0,reference_review_only
+3,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+3,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+3,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+3,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+3,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+3,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+3,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+3,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+3,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+3,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+3,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+4,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+4,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+4,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+4,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+4,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+4,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+4,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+4,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+4,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+4,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+4,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+5,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+5,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+5,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+5,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+5,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+5,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+5,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+5,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+5,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+5,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+5,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+6,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+6,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+6,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+6,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+6,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+6,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+6,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+6,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+6,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+6,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+6,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+7,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+7,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+7,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+7,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+7,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+7,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+7,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+7,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+7,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+7,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+7,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+8,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+8,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+8,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+8,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+8,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+8,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+8,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+8,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+8,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+8,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+8,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+9,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+9,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+9,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+9,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+9,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+9,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+9,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+9,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+9,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+9,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+9,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+10,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+10,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+10,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+10,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+10,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+10,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+10,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+10,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+10,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+10,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+10,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+11,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+11,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+11,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+11,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+11,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+11,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+11,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+11,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+11,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+11,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+11,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+12,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+12,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+12,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+12,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+12,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+12,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+12,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+12,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+12,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+12,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+12,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+13,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+13,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+13,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+13,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+13,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+13,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+13,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+13,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+13,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+13,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+13,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+14,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+14,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+14,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+14,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+14,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+14,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+14,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+14,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+14,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+14,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+14,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+15,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+15,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+15,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+15,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+15,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+15,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+15,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+15,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+15,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+15,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+15,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+16,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+16,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+16,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+16,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+16,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+16,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+16,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+16,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+16,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+16,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+16,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+17,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+17,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+17,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+17,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+17,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+17,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+17,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+17,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+17,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+17,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+17,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+18,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+18,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+18,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+18,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+18,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+18,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+18,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+18,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+18,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+18,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+18,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+19,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+19,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+19,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+19,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+19,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+19,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+19,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+19,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+19,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+19,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+19,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+20,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+20,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+20,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+20,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+20,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+20,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+20,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+20,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+20,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+20,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+20,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+21,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+21,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+21,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+21,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+21,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+21,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+21,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+21,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+21,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+21,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+21,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+22,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+22,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+22,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+22,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+22,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+22,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+22,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+22,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+22,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+22,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+22,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+23,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+23,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+23,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+23,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+23,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+23,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+23,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+23,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+23,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+23,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+23,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+24,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+24,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+24,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+24,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+24,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+24,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+24,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+24,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+24,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+24,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+24,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+25,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+25,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+25,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+25,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+25,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+25,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+25,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+25,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+25,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+25,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+25,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+26,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+26,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+26,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+26,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+26,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+26,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+26,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+26,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+26,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+26,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+26,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+27,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+27,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+27,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+27,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+27,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+27,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+27,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+27,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+27,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+27,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+27,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+28,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+28,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+28,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+28,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+28,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+28,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+28,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+28,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+28,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+28,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+28,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+29,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+29,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+29,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+29,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+29,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+29,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+29,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+29,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+29,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+29,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+29,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+30,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+30,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+30,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+30,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+30,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+30,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+30,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+30,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+30,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+30,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+30,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+31,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+31,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+31,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+31,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+31,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+31,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+31,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+31,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+31,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+31,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+31,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+32,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+32,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+32,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+32,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+32,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+32,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+32,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+32,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+32,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+32,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+32,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+33,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+33,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+33,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+33,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+33,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+33,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+33,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+33,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+33,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+33,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+33,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+34,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+34,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+34,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+34,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+34,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+34,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+34,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+34,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+34,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+34,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+34,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+35,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+35,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+35,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+35,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+35,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+35,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+35,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+35,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+35,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+35,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+35,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+36,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+36,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+36,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+36,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+36,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+36,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+36,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+36,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+36,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+36,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+36,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+37,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+37,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+37,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+37,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+37,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+37,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+37,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+37,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+37,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+37,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+37,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+38,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+38,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+38,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+38,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+38,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+38,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+38,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+38,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+38,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+38,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+38,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+39,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+39,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+39,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+39,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+39,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+39,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+39,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+39,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+39,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+39,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+39,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+40,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+40,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+40,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+40,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+40,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+40,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+40,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+40,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+40,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+40,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+40,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+41,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+41,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+41,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+41,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+41,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+41,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+41,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+41,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+41,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+41,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+41,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+42,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+42,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+42,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+42,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+42,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+42,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+42,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+42,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+42,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+42,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+42,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+43,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+43,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+43,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+43,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+43,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+43,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+43,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+43,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+43,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+43,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+43,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+44,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+44,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+44,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+44,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+44,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+44,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+44,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+44,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+44,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+44,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+44,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+45,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+45,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+45,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+45,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+45,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+45,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+45,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+45,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+45,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+45,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+45,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+46,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+46,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+46,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+46,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+46,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+46,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+46,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+46,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+46,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+46,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+46,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+47,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+47,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+47,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+47,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+47,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+47,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+47,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+47,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+47,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+47,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+47,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+48,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+48,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+48,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+48,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+48,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+48,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+48,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+48,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+48,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+48,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+48,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+49,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+49,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+49,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+49,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+49,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+49,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+49,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+49,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+49,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+49,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+49,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+50,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+50,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+50,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+50,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+50,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+50,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+50,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+50,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+50,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+50,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+50,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+51,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+51,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+51,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+51,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+51,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+51,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+51,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+51,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+51,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+51,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+51,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+52,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+52,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+52,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+52,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+52,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+52,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+52,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+52,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+52,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+52,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+52,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+53,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+53,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+53,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+53,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+53,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+53,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+53,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+53,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+53,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+53,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+53,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+54,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+54,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+54,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+54,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+54,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+54,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+54,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+54,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+54,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+54,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+54,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+55,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+55,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+55,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+55,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+55,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+55,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+55,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+55,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+55,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+55,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+55,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+56,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+56,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+56,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+56,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+56,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+56,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+56,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+56,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+56,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+56,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+56,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+57,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+57,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+57,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+57,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+57,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+57,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+57,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+57,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+57,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+57,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+57,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+58,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+58,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+58,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+58,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+58,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+58,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+58,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+58,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+58,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+58,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+58,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+59,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+59,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+59,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+59,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+59,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+59,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+59,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+59,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+59,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+59,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+59,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+60,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+60,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+60,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+60,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+60,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+60,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+60,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+60,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+60,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+60,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+60,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+61,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+61,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+61,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+61,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+61,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+61,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+61,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+61,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+61,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+61,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+61,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+62,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+62,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+62,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+62,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+62,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+62,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+62,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+62,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+62,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+62,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+62,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+63,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+63,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+63,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+63,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+63,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+63,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+63,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+63,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+63,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+63,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+63,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+64,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+64,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+64,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+64,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+64,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+64,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+64,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+64,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+64,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+64,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+64,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+65,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+65,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+65,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+65,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+65,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+65,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+65,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+65,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+65,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+65,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+65,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+66,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+66,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+66,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+66,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+66,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+66,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+66,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+66,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+66,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+66,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+66,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+67,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+67,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+67,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+67,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+67,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+67,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+67,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+67,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+67,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+67,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+67,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+68,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+68,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+68,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+68,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+68,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+68,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+68,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+68,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+68,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+68,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+68,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+69,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+69,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+69,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+69,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+69,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+69,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+69,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+69,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+69,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+69,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+69,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+70,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+70,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+70,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+70,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+70,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+70,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+70,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+70,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+70,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+70,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+70,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+71,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+71,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+71,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+71,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+71,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+71,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+71,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+71,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+71,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+71,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+71,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+72,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+72,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+72,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+72,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+72,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+72,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+72,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+72,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+72,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+72,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+72,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+73,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+73,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+73,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+73,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+73,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+73,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+73,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+73,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+73,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+73,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+73,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+74,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+74,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+74,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+74,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+74,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+74,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+74,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+74,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+74,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+74,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+74,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+75,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+75,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+75,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+75,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+75,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+75,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+75,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+75,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+75,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+75,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+75,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+76,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+76,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+76,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+76,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+76,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+76,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+76,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+76,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+76,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+76,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+76,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+77,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+77,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+77,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+77,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+77,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+77,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+77,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+77,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+77,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+77,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+77,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+78,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+78,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+78,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+78,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+78,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+78,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+78,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+78,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+78,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+78,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+78,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+79,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+79,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+79,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+79,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+79,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+79,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+79,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+79,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+79,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+79,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+79,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+80,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+80,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+80,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+80,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+80,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+80,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+80,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+80,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+80,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+80,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+80,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+81,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+81,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+81,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+81,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+81,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+81,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+81,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+81,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+81,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+81,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+81,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+82,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+82,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+82,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+82,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+82,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+82,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+82,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+82,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+82,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+82,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+82,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+83,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+83,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+83,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+83,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+83,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+83,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+83,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+83,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+83,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+83,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+83,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+84,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+84,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+84,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+84,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+84,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+84,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+84,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+84,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+84,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+84,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+84,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+85,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+85,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+85,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+85,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+85,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+85,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+85,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+85,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+85,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+85,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+85,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+86,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+86,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+86,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+86,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+86,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+86,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+86,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+86,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+86,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+86,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+86,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+87,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+87,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+87,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+87,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+87,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+87,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+87,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+87,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+87,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+87,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+87,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+88,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+88,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+88,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+88,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+88,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+88,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+88,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+88,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+88,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+88,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+88,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+89,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+89,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+89,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+89,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+89,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+89,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+89,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+89,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+89,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+89,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+89,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+90,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+90,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+90,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+90,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+90,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+90,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+90,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+90,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+90,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+90,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+90,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+91,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+91,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+91,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+91,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+91,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+91,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+91,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+91,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+91,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+91,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+91,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+92,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+92,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+92,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+92,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+92,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+92,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+92,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+92,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+92,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+92,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+92,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+93,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+93,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+93,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+93,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+93,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+93,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+93,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+93,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+93,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+93,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+93,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+94,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+94,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+94,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+94,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+94,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+94,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+94,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+94,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+94,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+94,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+94,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+95,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+95,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+95,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+95,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+95,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+95,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+95,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+95,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+95,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+95,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+95,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+96,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+96,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+96,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+96,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+96,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+96,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+96,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+96,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+96,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+96,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+96,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+97,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+97,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+97,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+97,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+97,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+97,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+97,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+97,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+97,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+97,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+97,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+98,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+98,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+98,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+98,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+98,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+98,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+98,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+98,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+98,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+98,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+98,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+99,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+99,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+99,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+99,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+99,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+99,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+99,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+99,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+99,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+99,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+99,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+100,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+100,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+100,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+100,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+100,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+100,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+100,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+100,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+100,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+100,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+100,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+101,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+101,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+101,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+101,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+101,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+101,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+101,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+101,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+101,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+101,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+101,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+102,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+102,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+102,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+102,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+102,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+102,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+102,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+102,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+102,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+102,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+102,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+103,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+103,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+103,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+103,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+103,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+103,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+103,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+103,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+103,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+103,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+103,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only
+104,A,Calcium nitrate,700,3,2.1,0.3255,0.0,0.0,reference_review_only
+104,A,Potassium nitrate 13:0:46,400,3,1.2,0.156,0.0,0.552,reference_review_only
+104,A,Fe EDTA or sulphate,20,3,0.06,0.0,0.0,0.0,reference_review_only
+104,B,MAP 12:61:0,300,3,0.9,0.108,0.549,0.0,reference_review_only
+104,B,SOP 0:0:50,700,3,2.1,0.0,0.0,1.05,reference_review_only
+104,B,Magnesium sulphate,700,3,2.1,0.0,0.0,0.0,reference_review_only
+104,B,Manganese sulphate,5,3,0.015,0.0,0.0,0.0,reference_review_only
+104,B,Zinc sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+104,B,Copper sulphate,3,3,0.009,0.0,0.0,0.0,reference_review_only
+104,B,Sodium molybdate,1,3,0.003,0.0,0.0,0.0,reference_review_only
+104,B,Borax,3,3,0.009,0.0,0.0,0.0,reference_review_only

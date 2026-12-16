@@ -1,0 +1,4 @@
+......                                                                   [100%]
+6 passed in 0.06s
+
+Local FastAPI smoke checks: dashboard, health, evaluate, stage image PASS. Azure deployment, ML training, real sensor integration not tested.

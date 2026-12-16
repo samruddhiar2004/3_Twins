@@ -1,0 +1,7 @@
+pest,metric,trigger,type,action
+thrips,mean insects per flower,1,OAT,Inspect buds and blooms and review IPM
+spider mites,mean motile mites per whole leaf,2,OAT,Inspect undersides and hot spots
+whitefly,mean adults per whole leaf,2,OAT,Inspect underside and immature stages
+aphid,proportion of sampled plants with colonies,0.05,OAT,Inspect growing points
+leaf miner,active mines in sampled plants,1,OAT,Inspect live larvae and parasitoids
+root knot nematode,confirmed gall or lab positive,first detection,diagnostic alert,Confirm pathogen and isolate affected bed

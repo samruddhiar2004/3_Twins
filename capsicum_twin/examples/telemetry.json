@@ -1,0 +1,1 @@
+{"tenant_id":"demo","event_id":"demo-001","zone_id":"GH-01","device_id":"sensor-001","timestamp_utc":"2026-12-12T10:00:00Z","variable":"vwc","value":0.24,"unit":"m3/m3","depth_cm":15,"quality":"SIMULATED"}

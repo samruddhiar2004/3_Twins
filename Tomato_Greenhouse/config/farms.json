@@ -1,0 +1,18 @@
+{
+  "tomgh-demo": {
+    "devices": [
+      "tomgh-device01"
+    ],
+    "cultivar": "Demo indeterminate hybrid",
+    "transplant_date": "2026-10-02",
+    "area_ha": 0.1,
+    "plant_count": 2500,
+    "efficiency": 0.9,
+    "soil_calibrated": false,
+    "fc": 0.32,
+    "pwp": 0.15,
+    "saturation_vwc": 0.42,
+    "ec_alert_ds_m": null,
+    "gh_water_model": null
+  }
+}

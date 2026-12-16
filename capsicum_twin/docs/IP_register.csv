@@ -1,0 +1,7 @@
+asset_id,asset,provenance,proposed_custodian,rights_status,review_required
+CAP-01,Rule engine and source code,Generated starter,ADT AI Training Foundation,Unassigned pending review,Contributor and partner IP review
+CAP-02,Config and agronomy schedules,Public references plus provisional assumptions,Agronomy lead,Public facts and original allocation,Scientific approval
+CAP-03,Stage illustrations,AI-generated,Product owner,Provider terms and exclusivity review,Visual QA
+CAP-04,Synthetic spatial grids,Generated demonstration,RS lead,No actual field data,Replace with licensed data
+CAP-05,Future field observations,Not supplied,Data steward,Consent and contract pending,Data protection
+CAP-06,Future trained model,Not trained,ML lead,Dataset and contributor rights pending,Model card and validation
