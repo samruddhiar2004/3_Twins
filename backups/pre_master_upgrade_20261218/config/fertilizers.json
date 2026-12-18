@@ -1,0 +1,110 @@
+{
+  "products": [
+    {
+      "id": "calcium_nitrate",
+      "name": "Calcium Nitrate (15.5-0-0 + 18.5 Ca)",
+      "tank": "A",
+      "water_soluble": true,
+      "n_pct": 15.5,
+      "p2o5_pct": 0.0,
+      "k2o_pct": 0.0,
+      "ca_pct": 18.5,
+      "mg_pct": 0.0,
+      "s_pct": 0.0,
+      "ec_per_g_l": 0.95,
+      "incompatible_with": ["phosphates", "sulfates"]
+    },
+    {
+      "id": "kno3",
+      "name": "Potassium Nitrate (13-0-45)",
+      "tank": "A",
+      "water_soluble": true,
+      "n_pct": 13.0,
+      "p2o5_pct": 0.0,
+      "k2o_pct": 45.0,
+      "ca_pct": 0.0,
+      "mg_pct": 0.0,
+      "s_pct": 0.0,
+      "ec_per_g_l": 1.30,
+      "incompatible_with": []
+    },
+    {
+      "id": "map_12_61_0",
+      "name": "Monoammonium Phosphate MAP (12-61-0)",
+      "tank": "B",
+      "water_soluble": true,
+      "n_pct": 12.0,
+      "p2o5_pct": 61.0,
+      "k2o_pct": 0.0,
+      "ca_pct": 0.0,
+      "mg_pct": 0.0,
+      "s_pct": 0.0,
+      "ec_per_g_l": 0.85,
+      "incompatible_with": ["calcium"]
+    },
+    {
+      "id": "mkp_0_52_34",
+      "name": "Monopotassium Phosphate MKP (0-52-34)",
+      "tank": "B",
+      "water_soluble": true,
+      "n_pct": 0.0,
+      "p2o5_pct": 52.0,
+      "k2o_pct": 34.0,
+      "ca_pct": 0.0,
+      "mg_pct": 0.0,
+      "s_pct": 0.0,
+      "ec_per_g_l": 0.72,
+      "incompatible_with": ["calcium"]
+    },
+    {
+      "id": "sop_0_0_50",
+      "name": "Potassium Sulphate SOP (0-0-50 + 17.5 S)",
+      "tank": "B",
+      "water_soluble": true,
+      "n_pct": 0.0,
+      "p2o5_pct": 0.0,
+      "k2o_pct": 50.0,
+      "ca_pct": 0.0,
+      "mg_pct": 0.0,
+      "s_pct": 17.5,
+      "ec_per_g_l": 1.15,
+      "incompatible_with": ["calcium"]
+    },
+    {
+      "id": "urea_46",
+      "name": "Urea (46-0-0)",
+      "tank": "A",
+      "water_soluble": true,
+      "n_pct": 46.0,
+      "p2o5_pct": 0.0,
+      "k2o_pct": 0.0,
+      "ca_pct": 0.0,
+      "mg_pct": 0.0,
+      "s_pct": 0.0,
+      "ec_per_g_l": 0.05,
+      "incompatible_with": []
+    },
+    {
+      "id": "mgso4",
+      "name": "Magnesium Sulphate (9.6 Mg + 13 S)",
+      "tank": "B",
+      "water_soluble": true,
+      "n_pct": 0.0,
+      "p2o5_pct": 0.0,
+      "k2o_pct": 0.0,
+      "ca_pct": 0.0,
+      "mg_pct": 9.6,
+      "s_pct": 13.0,
+      "ec_per_g_l": 0.78,
+      "incompatible_with": ["calcium"]
+    }
+  ],
+  "micronutrient_mix": [
+    {"id": "fe_edta", "name": "Fe-EDTA (12% Fe)", "tank": "A", "element": "Fe", "pct": 12.0, "target_ppm": 2.0},
+    {"id": "mn_so4", "name": "Manganese Sulphate (30.5% Mn)", "tank": "B", "element": "Mn", "pct": 30.5, "target_ppm": 0.55},
+    {"id": "zn_so4", "name": "Zinc Sulphate (21% Zn)", "tank": "B", "element": "Zn", "pct": 21.0, "target_ppm": 0.35},
+    {"id": "cu_so4", "name": "Copper Sulphate (25% Cu)", "tank": "B", "element": "Cu", "pct": 25.0, "target_ppm": 0.05},
+    {"id": "borax", "name": "Borax / Solubor (11-20% B)", "tank": "B", "element": "B", "pct": 11.3, "target_ppm": 0.35},
+    {"id": "na_molybdate", "name": "Sodium Molybdate (39% Mo)", "tank": "B", "element": "Mo", "pct": 39.0, "target_ppm": 0.05}
+  ]
+}

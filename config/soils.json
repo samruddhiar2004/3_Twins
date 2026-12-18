@@ -1,0 +1,107 @@
+{
+  "red_sandy_loam": {
+    "name": "Red Sandy Loam (Inceptisol / Alfisol)",
+    "texture": "Sandy Loam",
+    "clay_pct": 16,
+    "sand_pct": 62,
+    "silt_pct": 22,
+    "drainage_class": "well_drained",
+    "typical_ph": 6.3,
+    "typical_ec_ds_m": 0.6,
+    "cec_meq_100g": 14,
+    "fc": 0.25,
+    "pwp": 0.11,
+    "saturation_vwc": 0.42,
+    "bulk_density_g_cm3": 1.42,
+    "organic_carbon_pct": 0.65,
+    "crop_notes": {
+      "tomato": "Highly suitable; warms fast, low bacterial wilt waterlogging risk.",
+      "capsicum": "Ideal for drip + raised bed open-field and soil polyhouse.",
+      "gerbera": "Excellent when formed into 30 cm porous raised beds with compost."
+    }
+  },
+  "clay_loam_alluvial": {
+    "name": "Alluvial / Medium Clay Loam",
+    "texture": "Clay Loam",
+    "clay_pct": 31,
+    "sand_pct": 34,
+    "silt_pct": 35,
+    "drainage_class": "moderately_well_drained",
+    "typical_ph": 6.7,
+    "typical_ec_ds_m": 0.85,
+    "cec_meq_100g": 24,
+    "fc": 0.32,
+    "pwp": 0.15,
+    "saturation_vwc": 0.45,
+    "bulk_density_g_cm3": 1.35,
+    "organic_carbon_pct": 0.80,
+    "crop_notes": {
+      "tomato": "Optimal high-fertility soil with strong nutrient retention.",
+      "capsicum": "Suitable on raised beds; avoid over-irrigation to prevent Phytophthora.",
+      "gerbera": "Requires coarse sand/cocopeat/FYM incorporation for aeration in beds."
+    }
+  },
+  "black_cotton_vertisol": {
+    "name": "Deccan Black Cotton Soil (Vertisol)",
+    "texture": "Heavy Clay",
+    "clay_pct": 52,
+    "sand_pct": 18,
+    "silt_pct": 30,
+    "drainage_class": "imperfect_poor",
+    "typical_ph": 7.7,
+    "typical_ec_ds_m": 1.15,
+    "cec_meq_100g": 42,
+    "fc": 0.39,
+    "pwp": 0.21,
+    "saturation_vwc": 0.49,
+    "bulk_density_g_cm3": 1.28,
+    "organic_carbon_pct": 0.72,
+    "crop_notes": {
+      "tomato": "High water holding & K availability, but Kharif waterlogging & wilt risk; requires 20-25 cm raised beds and P-credit check.",
+      "capsicum": "High Phytophthora root rot & Fe/Zn lockup risk above pH 7.5; must use raised beds and pH buffering.",
+      "gerbera": "Unsuitable raw; requires 30-35 cm raised beds amended with red soil, sand, and cocopeat/rice husk to prevent crown/root rot."
+    }
+  },
+  "lateritic_loam": {
+    "name": "Lateritic Acidic Loam",
+    "texture": "Sandy Clay Loam",
+    "clay_pct": 24,
+    "sand_pct": 52,
+    "silt_pct": 24,
+    "drainage_class": "well_drained",
+    "typical_ph": 5.4,
+    "typical_ec_ds_m": 0.35,
+    "cec_meq_100g": 10,
+    "fc": 0.27,
+    "pwp": 0.13,
+    "saturation_vwc": 0.43,
+    "bulk_density_g_cm3": 1.38,
+    "organic_carbon_pct": 0.90,
+    "crop_notes": {
+      "tomato": "Good drainage, but pH <5.6 increases bacterial wilt & Ca/Mg deficiency; apply dolomite/lime per soil test.",
+      "capsicum": "Good drainage; needs pH adjustment to 5.8-6.5 and Ca/B supplementation.",
+      "gerbera": "Naturally near target pH 5.5-6.5; very good physical structure on raised beds."
+    }
+  },
+  "cocopeat_perlite_70_30": {
+    "name": "Cocopeat + Perlite (70:30 Protected Substrate)",
+    "texture": "Soilless Organic-Mineral Substrate",
+    "clay_pct": 0,
+    "sand_pct": 0,
+    "silt_pct": 0,
+    "drainage_class": "high_aeration_free_draining",
+    "typical_ph": 5.8,
+    "typical_ec_ds_m": 0.45,
+    "cec_meq_100g": 65,
+    "fc": 0.56,
+    "pwp": 0.20,
+    "saturation_vwc": 0.78,
+    "bulk_density_g_cm3": 0.14,
+    "organic_carbon_pct": 42.0,
+    "crop_notes": {
+      "tomato": "Greenhouse substrate only; enables high-frequency pulse fertigation with 15-25% drain fraction.",
+      "capsicum": "Optimal for long-cycle greenhouse bell pepper; eliminates soil-borne bacterial wilt and nematodes.",
+      "gerbera": "Optimal greenhouse bed/trough medium; ensures dry crown and rapid root oxygenation."
+    }
+  }
+}

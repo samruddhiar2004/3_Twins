@@ -1,0 +1,66 @@
+{
+  "crop": "tomato",
+  "system": "open_field",
+  "display_name": "Tomato — Open-Field Drip Irrigated",
+  "model_id": "dtmi:adt:agri:CropZone;1",
+  "twin_prefix": "tomof",
+  "cycle_days": 150,
+  "base_temp_c": 10.0,
+  "upper_gdd_temp_c": 32.0,
+  "plant_density_m2": 2.35,
+  "stages": [
+    {"id": "establishment", "dat_start": 0, "dat_end": 14, "kc": 0.60, "root_depth_m": 0.15, "n_frac": 0.10, "p_frac": 0.05, "k_frac": 0.10},
+    {"id": "vegetative", "dat_start": 15, "dat_end": 30, "kc": 0.78, "root_depth_m": 0.25, "n_frac": 0.25, "p_frac": 0.10, "k_frac": 0.25},
+    {"id": "flowering", "dat_start": 31, "dat_end": 50, "kc": 1.05, "root_depth_m": 0.40, "n_frac": 0.25, "p_frac": 0.10, "k_frac": 0.25},
+    {"id": "fruit_set", "dat_start": 51, "dat_end": 65, "kc": 1.15, "root_depth_m": 0.50, "n_frac": 0.18, "p_frac": 0.05, "k_frac": 0.18},
+    {"id": "fruit_enlargement", "dat_start": 66, "dat_end": 100, "kc": 1.15, "root_depth_m": 0.55, "n_frac": 0.14, "p_frac": 0.03, "k_frac": 0.14},
+    {"id": "harvest", "dat_start": 101, "dat_end": 150, "kc": 0.85, "root_depth_m": 0.55, "n_frac": 0.08, "p_frac": 0.02, "k_frac": 0.08}
+  ],
+  "climate": {
+    "day_temp_opt_c": [21.0, 28.5],
+    "night_temp_opt_c": [15.5, 20.5],
+    "temp_abs_min_c": 8.0,
+    "temp_abs_max_c": 37.0,
+    "heat_repro_c": 32.0,
+    "rh_opt_pct": [55.0, 75.0],
+    "rh_condensation_pct": 90.0,
+    "vpd_opt_kpa": [0.5, 1.3],
+    "vpd_min_kpa": 0.4,
+    "vpd_max_kpa": 1.7,
+    "co2_opt_ppm": [400, 450],
+    "dli_opt_mol_m2": [20.0, 35.0],
+    "par_opt_umol_m2_s": [500, 1200],
+    "soil_temp_opt_c": [18.0, 25.0],
+    "rain_tol_mm_day": 35.0
+  },
+  "soil_requirements": {
+    "ph_opt": [6.0, 7.0],
+    "ph_tol": [5.5, 7.8],
+    "ec_opt_ds_m": [1.0, 2.2],
+    "ec_max_ds_m": 2.8,
+    "depletion_fraction_p": 0.40,
+    "preferred_soils": ["red_sandy_loam", "clay_loam_alluvial", "black_cotton_vertisol"]
+  },
+  "nutrition": {
+    "source": "TNAU Agritech drip hybrid reference (verify P credit on high-P Deccan soils)",
+    "total_kg_ha": {"N": 200.0, "P2O5": 250.0, "K2O": 250.0},
+    "basal_kg_ha": {"N": 0.0, "P2O5": 187.5, "K2O": 0.0},
+    "ca_target_kg_ha": 95.0,
+    "mg_target_kg_ha": 35.0,
+    "segments": [
+      {"start": 1, "end": 10, "kg_ha": [20.0, 12.5, 25.0]},
+      {"start": 11, "end": 40, "kg_ha": [80.0, 25.0, 100.0]},
+      {"start": 41, "end": 70, "kg_ha": [60.0, 12.5, 75.0]},
+      {"start": 71, "end": 150, "kg_ha": [40.0, 12.5, 50.0]}
+    ]
+  },
+  "yield_benchmark": {
+    "unit": "t/ha",
+    "baseline_t_ha": 48.0,
+    "optimal_t_ha": 72.0,
+    "max_potential_t_ha": 95.0,
+    "avg_fruit_mass_g": 90.0,
+    "marketable_fraction_ref": 0.84
+  },
+  "diseases": ["early_blight", "late_blight", "leaf_curl_virus", "bacterial_wilt", "fusarium_wilt", "septoria_leaf_spot", "anthracnose"]
+}

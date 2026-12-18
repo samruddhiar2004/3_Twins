@@ -1,0 +1,9 @@
+services:
+  agritwin-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - SQLITE_PATH=/srv/data/agritwin.sqlite
+    volumes:
+      - ./data:/srv/data

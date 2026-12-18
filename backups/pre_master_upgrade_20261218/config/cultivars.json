@@ -1,0 +1,20 @@
+{
+  "tomato": [
+    {"id": "Arka Rakshak", "habit": "semi_determinate", "system": ["open_field", "greenhouse"], "fruit_mass_g": 95, "declared_resistance": ["ToLCV", "Bacterial wilt", "Early blight"], "source": "ICAR-IIHR"},
+    {"id": "Arka Samrat", "habit": "semi_determinate", "system": ["open_field"], "fruit_mass_g": 95, "declared_resistance": ["ToLCV", "Bacterial wilt", "Early blight"], "source": "ICAR-IIHR"},
+    {"id": "Heemsohna / Indeterminate Polyhouse", "habit": "indeterminate", "system": ["greenhouse"], "fruit_mass_g": 110, "declared_resistance": ["ToLCV", "Fusarium"], "source": "Commercial protected hybrid"}
+  ],
+  "capsicum": [
+    {"id": "Indra (Green Blocky)", "habit": "indeterminate", "colour": "green", "system": ["greenhouse", "open_field"], "fruit_mass_g": 175, "declared_resistance": ["TMV"], "source": "Commercial hybrid"},
+    {"id": "Bachata / Inspiration (Red/Yellow)", "habit": "indeterminate", "colour": "yellow", "system": ["greenhouse"], "fruit_mass_g": 185, "declared_resistance": ["TMV", "PMMoV"], "source": "Protected hybrid"},
+    {"id": "California Wonder", "habit": "bushy_op", "colour": "green", "system": ["open_field"], "fruit_mass_g": 140, "declared_resistance": [], "source": "TNAU reference"}
+  ],
+  "gerbera": [
+    {"id": "YCD-1", "colour": "pink", "system": ["greenhouse", "open_field"], "stem_target_cm": 50, "flower_dia_cm": 10.5, "source": "TNAU"},
+    {"id": "Ruby Red", "colour": "red", "system": ["greenhouse"], "stem_target_cm": 55, "flower_dia_cm": 11.5, "source": "TNAU"},
+    {"id": "Supernova", "colour": "yellow", "system": ["greenhouse"], "stem_target_cm": 54, "flower_dia_cm": 11.0, "source": "TNAU"},
+    {"id": "Pink Elegance", "colour": "pink", "system": ["greenhouse", "open_field"], "stem_target_cm": 52, "flower_dia_cm": 11.0, "source": "TNAU"},
+    {"id": "Carrera", "colour": "orange", "system": ["greenhouse"], "stem_target_cm": 53, "flower_dia_cm": 11.2, "source": "TNAU"},
+    {"id": "Snow Flake", "colour": "cream", "system": ["greenhouse"], "stem_target_cm": 50, "flower_dia_cm": 10.5, "source": "TNAU"}
+  ]
+}

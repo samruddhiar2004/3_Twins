@@ -1,0 +1,65 @@
+{
+  "crop": "tomato",
+  "system": "greenhouse",
+  "display_name": "Tomato — Controlled Polyhouse / Greenhouse",
+  "model_id": "dtmi:adt:agri:CropZone;1",
+  "twin_prefix": "tomgh",
+  "cycle_days": 138,
+  "base_temp_c": 10.0,
+  "upper_gdd_temp_c": 30.0,
+  "plant_density_m2": 2.4,
+  "stages": [
+    {"id": "establishment", "dat_start": 0, "dat_end": 14, "kc": 0.60, "root_depth_m": 0.15, "n_frac": 0.05, "p_frac": 0.08, "k_frac": 0.05},
+    {"id": "vegetative", "dat_start": 15, "dat_end": 30, "kc": 0.80, "root_depth_m": 0.25, "n_frac": 0.20, "p_frac": 0.15, "k_frac": 0.15},
+    {"id": "flowering", "dat_start": 31, "dat_end": 50, "kc": 1.00, "root_depth_m": 0.35, "n_frac": 0.25, "p_frac": 0.25, "k_frac": 0.22},
+    {"id": "fruit_set", "dat_start": 51, "dat_end": 65, "kc": 1.15, "root_depth_m": 0.45, "n_frac": 0.22, "p_frac": 0.24, "k_frac": 0.25},
+    {"id": "fruit_enlargement", "dat_start": 66, "dat_end": 85, "kc": 1.15, "root_depth_m": 0.50, "n_frac": 0.18, "p_frac": 0.18, "k_frac": 0.20},
+    {"id": "harvest", "dat_start": 86, "dat_end": 138, "kc": 0.90, "root_depth_m": 0.50, "n_frac": 0.10, "p_frac": 0.10, "k_frac": 0.13}
+  ],
+  "climate": {
+    "day_temp_opt_c": [22.0, 28.0],
+    "night_temp_opt_c": [16.0, 20.0],
+    "temp_abs_min_c": 10.0,
+    "temp_abs_max_c": 35.0,
+    "heat_repro_c": 32.0,
+    "rh_opt_pct": [60.0, 75.0],
+    "rh_condensation_pct": 88.0,
+    "vpd_opt_kpa": [0.5, 1.2],
+    "vpd_min_kpa": 0.4,
+    "vpd_max_kpa": 1.5,
+    "co2_opt_ppm": [600, 1000],
+    "dli_opt_mol_m2": [15.0, 25.0],
+    "par_opt_umol_m2_s": [400, 850],
+    "soil_temp_opt_c": [18.0, 24.0]
+  },
+  "soil_requirements": {
+    "ph_opt": [6.0, 6.8],
+    "ph_tol": [5.5, 7.5],
+    "ec_opt_ds_m": [1.5, 2.5],
+    "ec_max_ds_m": 3.2,
+    "depletion_fraction_p": 0.40,
+    "preferred_soils": ["clay_loam_alluvial", "red_sandy_loam", "cocopeat_perlite_70_30"]
+  },
+  "nutrition": {
+    "source": "Rawat et al. (2023) Pantnagar naturally ventilated polyhouse, DOI:10.3390/agronomy13030665",
+    "total_kg_ha": {"N": 300.0, "P2O5": 150.0, "K2O": 150.0},
+    "basal_kg_ha": {"N": 0.0, "P2O5": 0.0, "K2O": 0.0},
+    "ca_target_kg_ha": 120.0,
+    "mg_target_kg_ha": 45.0,
+    "segments": [
+      {"start": 15, "end": 45, "kg_ha": [45.0, 15.0, 15.0]},
+      {"start": 47, "end": 76, "kg_ha": [120.0, 60.0, 60.0]},
+      {"start": 77, "end": 107, "kg_ha": [90.0, 60.0, 60.0]},
+      {"start": 108, "end": 138, "kg_ha": [45.0, 15.0, 15.0]}
+    ]
+  },
+  "yield_benchmark": {
+    "unit": "t/ha",
+    "baseline_t_ha": 115.0,
+    "optimal_t_ha": 165.0,
+    "max_potential_t_ha": 210.0,
+    "avg_fruit_mass_g": 105.0,
+    "marketable_fraction_ref": 0.90
+  },
+  "diseases": ["early_blight", "late_blight", "leaf_mould", "grey_mould", "powdery_mildew", "leaf_curl_virus", "bacterial_wilt", "blossom_end_rot"]
+}

@@ -1,0 +1,73 @@
+{
+  "crop": "gerbera",
+  "system": "greenhouse",
+  "display_name": "Gerbera (Cut-Flower) — Raised-Bed Polyhouse",
+  "model_id": "dtmi:adt:agri:CropZone;1",
+  "twin_prefix": "gergh",
+  "cycle_days": 728,
+  "base_temp_c": null,
+  "upper_gdd_temp_c": null,
+  "plant_density_m2": 9.0,
+  "stages": [
+    {"id": "establishment", "dat_start": 0, "dat_end": 14, "kc": 0.55, "root_depth_m": 0.15, "n_frac": 0.02, "p_frac": 0.02, "k_frac": 0.02},
+    {"id": "rosette", "dat_start": 15, "dat_end": 55, "kc": 0.75, "root_depth_m": 0.25, "n_frac": 0.08, "p_frac": 0.08, "k_frac": 0.08},
+    {"id": "bud_development", "dat_start": 56, "dat_end": 83, "kc": 0.90, "root_depth_m": 0.30, "n_frac": 0.10, "p_frac": 0.10, "k_frac": 0.10},
+    {"id": "first_harvest", "dat_start": 84, "dat_end": 111, "kc": 0.95, "root_depth_m": 0.30, "n_frac": 0.10, "p_frac": 0.10, "k_frac": 0.10},
+    {"id": "continuous_harvest", "dat_start": 112, "dat_end": 727, "kc": 0.95, "root_depth_m": 0.30, "n_frac": 0.70, "p_frac": 0.70, "k_frac": 0.70}
+  ],
+  "climate": {
+    "day_temp_opt_c": [22.0, 25.0],
+    "night_temp_opt_c": [12.0, 16.0],
+    "temp_abs_min_c": 10.0,
+    "temp_abs_max_c": 35.0,
+    "heat_repro_c": 30.0,
+    "rh_opt_pct": [68.0, 75.0],
+    "rh_condensation_pct": 85.0,
+    "vpd_opt_kpa": [0.5, 1.2],
+    "vpd_min_kpa": 0.4,
+    "vpd_max_kpa": 1.5,
+    "co2_opt_ppm": [500, 800],
+    "dli_opt_mol_m2": [12.0, 18.0],
+    "par_opt_umol_m2_s": [300, 650],
+    "soil_temp_opt_c": [17.0, 22.0]
+  },
+  "soil_requirements": {
+    "ph_opt": [5.5, 6.5],
+    "ph_tol": [5.2, 6.8],
+    "ec_opt_ds_m": [1.2, 1.8],
+    "ec_max_ds_m": 2.2,
+    "depletion_fraction_p": 0.35,
+    "preferred_soils": ["cocopeat_perlite_70_30", "red_sandy_loam", "lateritic_loam"]
+  },
+  "nutrition": {
+    "source": "TNAU Gerbera two-tank polyhouse schedule (weekly per 500 m2 net bed area from week 3)",
+    "total_kg_ha_annual": {"N": 590.0, "P2O5": 549.0, "K2O": 1602.0},
+    "weekly_kg_500m2": {"N": 0.5895, "P2O5": 0.549, "K2O": 1.602},
+    "ca_target_kg_ha_annual": 400.0,
+    "mg_target_kg_ha_annual": 210.0,
+    "ab_tank_500m2_g_per_event": [
+      {"tank": "A", "product": "Calcium nitrate", "g_per_event": 700, "n_pct": 15.5, "ca_pct": 18.5},
+      {"tank": "A", "product": "Potassium nitrate 13:0:46", "g_per_event": 400, "n_pct": 13.0, "k2o_pct": 46.0},
+      {"tank": "A", "product": "Fe-EDTA (12% Fe)", "g_per_event": 20},
+      {"tank": "B", "product": "MAP 12:61:0", "g_per_event": 300, "n_pct": 12.0, "p2o5_pct": 61.0},
+      {"tank": "B", "product": "SOP 0:0:50", "g_per_event": 700, "k2o_pct": 50.0, "s_pct": 17.5},
+      {"tank": "B", "product": "Magnesium sulphate", "g_per_event": 700, "mg_pct": 9.6, "s_pct": 13.0},
+      {"tank": "B", "product": "Manganese sulphate", "g_per_event": 5},
+      {"tank": "B", "product": "Zinc sulphate", "g_per_event": 3},
+      {"tank": "B", "product": "Copper sulphate", "g_per_event": 3},
+      {"tank": "B", "product": "Sodium molybdate", "g_per_event": 1},
+      {"tank": "B", "product": "Borax", "g_per_event": 3}
+    ]
+  },
+  "yield_benchmark": {
+    "unit": "stems/m2/year",
+    "baseline_stems_m2_yr": 160.0,
+    "optimal_stems_m2_yr": 195.0,
+    "max_potential_stems_m2_yr": 230.0,
+    "flowers_per_plant_yr": 22.0,
+    "stem_length_cm_ref": 52.0,
+    "flower_diameter_cm_ref": 10.8,
+    "marketable_fraction_ref": 0.90
+  },
+  "diseases": ["botrytis_grey_mould", "phytophthora_crown_rot", "pythium_root_rot", "fusarium_wilt", "powdery_mildew", "leaf_spot", "viral_disease"]
+}

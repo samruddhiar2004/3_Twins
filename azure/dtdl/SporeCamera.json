@@ -1,0 +1,14 @@
+{
+  "@context": "dtmi:dtdl:context;2",
+  "@id": "dtmi:adt:agri:SporeCamera;1",
+  "@type": "Interface",
+  "displayName": "SporeAndCanopyCamera",
+  "contents": [
+    {"@type": "Property", "name": "cameraId", "schema": "string"},
+    {"@type": "Property", "name": "sporeCountM3", "schema": "double"},
+    {"@type": "Property", "name": "dominantSporeClass", "schema": "string"},
+    {"@type": "Property", "name": "foliarLesionPct", "schema": "double"},
+    {"@type": "Property", "name": "canopyThermalDeltaC", "schema": "double"},
+    {"@type": "Property", "name": "lastCapturedUtc", "schema": "dateTime"}
+  ]
+}

@@ -1,0 +1,17 @@
+fastapi>=0.115,<1
+pydantic>=2.9,<3
+uvicorn>=0.30,<1
+numpy>=1.26,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+pandas>=2.2,<3
+pillow>=10.0,<12
+joblib>=1.4,<2
+httpx>=0.27,<1
+pytest>=8,<9
+# Optional Azure runtime (used when BLOB_ACCOUNT_URL / IOT_EVENTHUB_CONNECTION / ADT_URL are configured)
+azure-identity>=1.19,<2
+azure-storage-blob>=12.24,<13
+azure-eventhub>=5.13,<6
+azure-eventhub-checkpointstoreblob>=1.1,<2
+azure-digitaltwins-core>=1.2,<2

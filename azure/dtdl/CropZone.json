@@ -1,0 +1,25 @@
+{
+  "@context": "dtmi:dtdl:context;2",
+  "@id": "dtmi:adt:agri:CropZone;1",
+  "@type": "Interface",
+  "displayName": "MultiCropAgriculturalZone",
+  "contents": [
+    {"@type": "Property", "name": "fieldId", "schema": "string"},
+    {"@type": "Property", "name": "crop", "schema": "string"},
+    {"@type": "Property", "name": "system", "schema": "string"},
+    {"@type": "Property", "name": "cultivar", "schema": "string"},
+    {"@type": "Property", "name": "timestamp", "schema": "dateTime"},
+    {"@type": "Property", "name": "stage", "schema": "string"},
+    {"@type": "Property", "name": "dat", "schema": "integer"},
+    {"@type": "Property", "name": "gdd", "schema": "double"},
+    {"@type": "Property", "name": "airTempC", "schema": "double"},
+    {"@type": "Property", "name": "rhPct", "schema": "double"},
+    {"@type": "Property", "name": "vpdKpa", "schema": "double"},
+    {"@type": "Property", "name": "soilVwc", "schema": "double"},
+    {"@type": "Property", "name": "sporeCountM3", "schema": "double"},
+    {"@type": "Property", "name": "alertCount", "schema": "integer"},
+    {"@type": "Property", "name": "approvalRequired", "schema": "boolean"},
+    {"@type": "Property", "name": "ruleVersion", "schema": "string"},
+    {"@type": "Relationship", "name": "hasSporeCamera", "target": "dtmi:adt:agri:SporeCamera;1"}
+  ]
+}

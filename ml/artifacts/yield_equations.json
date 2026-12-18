@@ -1,0 +1,248 @@
+{
+  "capsicum_greenhouse": {
+    "crop": "capsicum",
+    "system": "greenhouse",
+    "unit": "t/ha",
+    "features": [
+      "mean_day_temp_c",
+      "mean_vpd_kpa",
+      "dli_mol_m2",
+      "co2_ppm",
+      "soil_ph",
+      "root_ec_ds_m",
+      "water_stress_ks",
+      "npk_adequacy_ratio",
+      "disease_pressure_idx"
+    ],
+    "linear_equation_str": "Y = 11.73 - 0.789*mean_day_temp_c - 8.410*mean_vpd_kpa + 0.524*dli_mol_m2 + 0.011*co2_ppm - 1.875*soil_ph - 3.531*root_ec_ds_m + 55.312*water_stress_ks + 30.326*npk_adequacy_ratio - 34.638*disease_pressure_idx",
+    "standardized_sensitivities": {
+      "mean_day_temp_c": -2.728,
+      "mean_vpd_kpa": -3.859,
+      "dli_mol_m2": 1.618,
+      "co2_ppm": 1.908,
+      "soil_ph": -1.41,
+      "root_ec_ds_m": -2.51,
+      "water_stress_ks": 6.107,
+      "npk_adequacy_ratio": 4.216,
+      "disease_pressure_idx": -3.553
+    },
+    "poly_metrics": {
+      "r2": 0.5049,
+      "mae": 8.783,
+      "rmse": 11.005
+    },
+    "gbr_metrics": {
+      "r2": 0.8227,
+      "mae": 5.487,
+      "rmse": 6.586
+    },
+    "train_n": 240,
+    "test_n": 80,
+    "provenance": "literature_calibrated_benchmark (grouped farm-season holdout)"
+  },
+  "capsicum_open_field": {
+    "crop": "capsicum",
+    "system": "open_field",
+    "unit": "t/ha",
+    "features": [
+      "mean_day_temp_c",
+      "mean_vpd_kpa",
+      "dli_mol_m2",
+      "co2_ppm",
+      "soil_ph",
+      "root_ec_ds_m",
+      "water_stress_ks",
+      "npk_adequacy_ratio",
+      "disease_pressure_idx"
+    ],
+    "linear_equation_str": "Y = -17.25 - 0.071*mean_day_temp_c - 2.258*mean_vpd_kpa + 0.159*dli_mol_m2 + 0.049*co2_ppm - 0.609*soil_ph - 1.278*root_ec_ds_m + 19.285*water_stress_ks + 4.910*npk_adequacy_ratio - 8.560*disease_pressure_idx",
+    "standardized_sensitivities": {
+      "mean_day_temp_c": -0.234,
+      "mean_vpd_kpa": -0.994,
+      "dli_mol_m2": 0.655,
+      "co2_ppm": 0.476,
+      "soil_ph": -0.489,
+      "root_ec_ds_m": -0.762,
+      "water_stress_ks": 2.042,
+      "npk_adequacy_ratio": 0.714,
+      "disease_pressure_idx": -0.907
+    },
+    "poly_metrics": {
+      "r2": 0.5417,
+      "mae": 2.584,
+      "rmse": 3.237
+    },
+    "gbr_metrics": {
+      "r2": 0.7844,
+      "mae": 1.793,
+      "rmse": 2.22
+    },
+    "train_n": 240,
+    "test_n": 80,
+    "provenance": "literature_calibrated_benchmark (grouped farm-season holdout)"
+  },
+  "gerbera_greenhouse": {
+    "crop": "gerbera",
+    "system": "greenhouse",
+    "unit": "stems/m2/year",
+    "features": [
+      "mean_day_temp_c",
+      "mean_vpd_kpa",
+      "dli_mol_m2",
+      "co2_ppm",
+      "soil_ph",
+      "root_ec_ds_m",
+      "water_stress_ks",
+      "npk_adequacy_ratio",
+      "disease_pressure_idx"
+    ],
+    "linear_equation_str": "Y = 3.08 - 1.452*mean_day_temp_c - 8.305*mean_vpd_kpa + 2.142*dli_mol_m2 + 0.008*co2_ppm - 1.971*soil_ph - 10.237*root_ec_ds_m + 120.342*water_stress_ks + 34.313*npk_adequacy_ratio - 71.139*disease_pressure_idx",
+    "standardized_sensitivities": {
+      "mean_day_temp_c": -4.745,
+      "mean_vpd_kpa": -3.506,
+      "dli_mol_m2": 5.342,
+      "co2_ppm": 1.354,
+      "soil_ph": -1.494,
+      "root_ec_ds_m": -5.516,
+      "water_stress_ks": 13.118,
+      "npk_adequacy_ratio": 4.92,
+      "disease_pressure_idx": -7.104
+    },
+    "poly_metrics": {
+      "r2": 0.4309,
+      "mae": 18.313,
+      "rmse": 23.426
+    },
+    "gbr_metrics": {
+      "r2": 0.8016,
+      "mae": 10.847,
+      "rmse": 13.832
+    },
+    "train_n": 240,
+    "test_n": 80,
+    "provenance": "literature_calibrated_benchmark (grouped farm-season holdout)"
+  },
+  "gerbera_open_field": {
+    "crop": "gerbera",
+    "system": "open_field",
+    "unit": "stems/m2/year",
+    "features": [
+      "mean_day_temp_c",
+      "mean_vpd_kpa",
+      "dli_mol_m2",
+      "co2_ppm",
+      "soil_ph",
+      "root_ec_ds_m",
+      "water_stress_ks",
+      "npk_adequacy_ratio",
+      "disease_pressure_idx"
+    ],
+    "linear_equation_str": "Y = -19.97 - 0.524*mean_day_temp_c - 3.613*mean_vpd_kpa + 0.941*dli_mol_m2 + 0.092*co2_ppm - 3.981*soil_ph - 7.194*root_ec_ds_m + 70.276*water_stress_ks + 28.532*npk_adequacy_ratio - 60.684*disease_pressure_idx",
+    "standardized_sensitivities": {
+      "mean_day_temp_c": -1.74,
+      "mean_vpd_kpa": -1.477,
+      "dli_mol_m2": 3.048,
+      "co2_ppm": 0.921,
+      "soil_ph": -3.006,
+      "root_ec_ds_m": -3.383,
+      "water_stress_ks": 7.64,
+      "npk_adequacy_ratio": 4.017,
+      "disease_pressure_idx": -5.965
+    },
+    "poly_metrics": {
+      "r2": 0.5671,
+      "mae": 9.397,
+      "rmse": 11.482
+    },
+    "gbr_metrics": {
+      "r2": 0.824,
+      "mae": 5.876,
+      "rmse": 7.321
+    },
+    "train_n": 240,
+    "test_n": 80,
+    "provenance": "literature_calibrated_benchmark (grouped farm-season holdout)"
+  },
+  "tomato_greenhouse": {
+    "crop": "tomato",
+    "system": "greenhouse",
+    "unit": "t/ha",
+    "features": [
+      "mean_day_temp_c",
+      "mean_vpd_kpa",
+      "dli_mol_m2",
+      "co2_ppm",
+      "soil_ph",
+      "root_ec_ds_m",
+      "water_stress_ks",
+      "npk_adequacy_ratio",
+      "disease_pressure_idx"
+    ],
+    "linear_equation_str": "Y = 19.63 - 0.500*mean_day_temp_c - 17.604*mean_vpd_kpa + 0.929*dli_mol_m2 + 0.005*co2_ppm - 5.131*soil_ph - 5.182*root_ec_ds_m + 87.168*water_stress_ks + 43.981*npk_adequacy_ratio - 43.982*disease_pressure_idx",
+    "standardized_sensitivities": {
+      "mean_day_temp_c": -1.748,
+      "mean_vpd_kpa": -8.501,
+      "dli_mol_m2": 3.253,
+      "co2_ppm": 0.786,
+      "soil_ph": -3.698,
+      "root_ec_ds_m": -4.658,
+      "water_stress_ks": 9.794,
+      "npk_adequacy_ratio": 6.307,
+      "disease_pressure_idx": -4.516
+    },
+    "poly_metrics": {
+      "r2": 0.514,
+      "mae": 12.831,
+      "rmse": 15.903
+    },
+    "gbr_metrics": {
+      "r2": 0.8457,
+      "mae": 7.361,
+      "rmse": 8.961
+    },
+    "train_n": 240,
+    "test_n": 80,
+    "provenance": "literature_calibrated_benchmark (grouped farm-season holdout)"
+  },
+  "tomato_open_field": {
+    "crop": "tomato",
+    "system": "open_field",
+    "unit": "t/ha",
+    "features": [
+      "mean_day_temp_c",
+      "mean_vpd_kpa",
+      "dli_mol_m2",
+      "co2_ppm",
+      "soil_ph",
+      "root_ec_ds_m",
+      "water_stress_ks",
+      "npk_adequacy_ratio",
+      "disease_pressure_idx"
+    ],
+    "linear_equation_str": "Y = 29.56 - 0.363*mean_day_temp_c - 4.712*mean_vpd_kpa + 0.050*dli_mol_m2 - 0.034*co2_ppm - 0.617*soil_ph - 1.416*root_ec_ds_m + 28.133*water_stress_ks + 12.240*npk_adequacy_ratio - 13.264*disease_pressure_idx",
+    "standardized_sensitivities": {
+      "mean_day_temp_c": -1.227,
+      "mean_vpd_kpa": -2.215,
+      "dli_mol_m2": 0.242,
+      "co2_ppm": -0.359,
+      "soil_ph": -0.48,
+      "root_ec_ds_m": -0.979,
+      "water_stress_ks": 2.988,
+      "npk_adequacy_ratio": 1.795,
+      "disease_pressure_idx": -1.295
+    },
+    "poly_metrics": {
+      "r2": 0.5486,
+      "mae": 4.943,
+      "rmse": 5.989
+    },
+    "gbr_metrics": {
+      "r2": 0.7922,
+      "mae": 3.338,
+      "rmse": 4.064
+    },
+    "train_n": 240,
+    "test_n": 80,
+    "provenance": "literature_calibrated_benchmark (grouped farm-season holdout)"
+  }
+}
