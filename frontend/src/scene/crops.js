@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { createCurvedLeafGeometry, heatColor, sampleHeatGrid } from './materials';
+import { createCurvedLeafGeometry, createGerberaBloomGeometry, heatColor, sampleHeatGrid } from './materials';
 
 /**
  * Render botanically distinct, non-uniformly varied Tomato, Capsicum, or Gerbera rows
@@ -267,15 +267,14 @@ export function buildCropZone({
   const bloomsPerPlant = showFruits ? 3 : showFlowers ? 2 : 0;
   const leafGeo = createCurvedLeafGeometry(0.31 * (phase === 'seedling' ? 0.55 : phase === 'vegetative' ? 0.85 : 1), 0.12);
   const stalkGeo = new THREE.CylinderGeometry(0.007, 0.01, 0.44 * growth, 6);
-  const headRadius = showFruits ? 0.075 : 0.032; // smaller closed bud in flowering phase!
-  const headGeo = new THREE.CylinderGeometry(headRadius, 0.022, showFruits ? 0.024 : 0.038, 14);
-  const discGeo = new THREE.SphereGeometry(0.024, 8, 6);
+  const headGeo = showFruits ? createGerberaBloomGeometry(0.088, 14) : new THREE.CylinderGeometry(0.032, 0.02, 0.036, 12);
+  const discGeo = new THREE.SphereGeometry(0.028, 10, 8);
 
   const leaves = new THREE.InstancedMesh(leafGeo, leafMat, count * leavesPerPlant);
   const stalks = bloomsPerPlant > 0 ? new THREE.InstancedMesh(stalkGeo, stemMat, count * bloomsPerPlant) : null;
   const heads = bloomsPerPlant > 0 ? new THREE.InstancedMesh(
     headGeo,
-    new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.42 }),
+    new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.38, side: THREE.DoubleSide }),
     count * bloomsPerPlant
   ) : null;
   const discs = showFruits && bloomsPerPlant > 0 ? new THREE.InstancedMesh(

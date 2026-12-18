@@ -1,0 +1,12 @@
+parameter,mode,value,unit,source,status
+Kc_initial,open_field,0.60,dimensionless,R5,reference_adjust_locally
+Kc_mid,open_field,1.05,dimensionless,R5,reference_adjust_locally
+Kc_end,open_field,0.90,dimensionless,R5,reference_adjust_locally
+p,soil,0.30,fraction,R5,adjust_for_ETc_and_soil
+GDD_base,both,10,C,engineering_assumption,calibrate
+GDD_cap,both,30,C,engineering_assumption,calibrate
+VPD_band,both,0.5_to_1.3,kPa,engineering_assumption,calibrate
+NPK_GH,greenhouse_soil,250:250:250,kg_ha,R3,trial_reference_only
+NPK_open,open_field,160:60:30,kg_ha,R1,conventional_reference_only
+feed_EC,greenhouse_substrate,1.8_to_2.5,dS_m,R7_R8_plus_trial_assumption,calibrate
+ETL,both,not_set,scout_unit,R9,local_approval_required

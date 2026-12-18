@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { buildCommercialGreenhouse } from '../scene/greenhouse';
 import { buildOpenFieldSite } from '../scene/openField';
-import { heatColor, sampleHeatGrid } from '../scene/materials';
+import { createSkyDome, heatColor, sampleHeatGrid } from '../scene/materials';
 
 const GH_PRESETS = [
   { id: 'full', label: 'Full Facility', pos: [26, 15, 26], target: [0, 1.6, 0] },
@@ -67,8 +67,9 @@ export default function Scene3D({
     const height = container.clientHeight || 600;
 
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0xf3f5f0);
-    scene.fog = new THREE.Fog(0xf3f5f0, 48, 118);
+    scene.background = new THREE.Color(0xeef2eb);
+    scene.fog = new THREE.Fog(0xeef2eb, 58, 140);
+    scene.add(createSkyDome());
 
     const initPreset = (isGh ? GH_PRESETS : OF_PRESETS)[0];
     const camera = new THREE.PerspectiveCamera(44, width / height, 0.1, 240);

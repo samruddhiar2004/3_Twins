@@ -155,6 +155,130 @@ export function createCurvedLeafGeometry(length = 0.24, width = 0.11) {
   return geo;
 }
 
+/** Create soft sunlit agricultural sky dome gradient (horizon haze to pale cerulean). */
+export function createSkyDome() {
+  const geo = new THREE.SphereGeometry(145, 32, 20);
+  const pos = geo.attributes.position;
+  const cols = [];
+  const topCol = new THREE.Color(0x9ac6e8);
+  const midCol = new THREE.Color(0xd7e7f2);
+  const horCol = new THREE.Color(0xf3f5f0);
+  const c = new THREE.Color();
+  for (let i = 0; i < pos.count; i++) {
+    const y = pos.getY(i);
+    const h = Math.max(0, Math.min(1, y / 145));
+    if (h < 0.25) c.copy(horCol).lerp(midCol, h / 0.25);
+    else c.copy(midCol).lerp(topCol, (h - 0.25) / 0.75);
+    cols.push(c.r, c.g, c.b);
+  }
+  geo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3));
+  return new THREE.Mesh(
+    geo,
+    new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.BackSide, depthWrite: false })
+  );
+}
+
+/** Generate commercial white woven weed-mat ground cover texture for polyhouse bays. */
+export function createWeedMatTexture() {
+  const c = document.createElement('canvas');
+  c.width = 256;
+  c.height = 256;
+  const g = c.getContext('2d');
+  g.fillStyle = '#ecefe9';
+  g.fillRect(0, 0, 256, 256);
+  g.strokeStyle = 'rgba(180, 188, 176, 0.45)';
+  g.lineWidth = 1;
+  for (let i = 0; i < 256; i += 8) {
+    g.beginPath();
+    g.moveTo(i, 0);
+    g.lineTo(i, 256);
+    g.moveTo(0, i);
+    g.lineTo(256, i);
+    g.stroke();
+  }
+  // Faint green planting guide lines every 64px
+  g.strokeStyle = 'rgba(35, 75, 55, 0.28)';
+  g.lineWidth = 2;
+  for (let x = 32; x < 256; x += 64) {
+    g.beginPath();
+    g.moveTo(x, 0);
+    g.lineTo(x, 256);
+    g.stroke();
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(16, 12);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+/** Generate realistic monocrystalline PV solar cell grid texture. */
+export function createSolarCellTexture() {
+  const c = document.createElement('canvas');
+  c.width = 256;
+  c.height = 256;
+  const g = c.getContext('2d');
+  g.fillStyle = '#132752';
+  g.fillRect(0, 0, 256, 256);
+  // Subtle silicon wafer cells + silver busbars
+  g.strokeStyle = 'rgba(203, 213, 225, 0.65)';
+  g.lineWidth = 2;
+  for (let x = 0; x <= 256; x += 42.6) {
+    g.beginPath();
+    g.moveTo(x, 0);
+    g.lineTo(x, 256);
+    g.stroke();
+  }
+  for (let y = 0; y <= 256; y += 32) {
+    g.beginPath();
+    g.moveTo(0, y);
+    g.lineTo(256, y);
+    g.stroke();
+  }
+  g.strokeStyle = 'rgba(148, 163, 184, 0.28)';
+  g.lineWidth = 1;
+  for (let x = 14; x < 256; x += 42.6) {
+    g.beginPath();
+    g.moveTo(x, 0);
+    g.lineTo(x, 256);
+    g.stroke();
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+/** Create genuine 14-petal radial Gerbera daisy ray-floret geometry (instead of flat disc cylinder). */
+export function createGerberaBloomGeometry(radius = 0.088, petals = 14) {
+  const shape = new THREE.Shape();
+  for (let i = 0; i < petals; i++) {
+    const a0 = (i / petals) * Math.PI * 2;
+    const aMid = ((i + 0.5) / petals) * Math.PI * 2;
+    const rBase = radius * 0.24;
+    const rTip = radius * (i % 2 === 0 ? 1.0 : 0.92);
+    const x0 = Math.cos(a0) * rBase;
+    const y0 = Math.sin(a0) * rBase;
+    const xTip = Math.cos(aMid) * rTip;
+    const yTip = Math.sin(aMid) * rTip;
+    const aL = aMid - (Math.PI / petals) * 0.55;
+    const aR = aMid + (Math.PI / petals) * 0.55;
+    if (i === 0) shape.moveTo(x0, y0);
+    else shape.lineTo(x0, y0);
+    shape.quadraticCurveTo(Math.cos(aL) * rTip * 0.72, Math.sin(aL) * rTip * 0.72, xTip, yTip);
+    shape.quadraticCurveTo(Math.cos(aR) * rTip * 0.72, Math.sin(aR) * rTip * 0.72, Math.cos(((i + 1) / petals) * Math.PI * 2) * rBase, Math.sin(((i + 1) / petals) * Math.PI * 2) * rBase);
+  }
+  shape.closePath();
+  const geo = new THREE.ShapeGeometry(shape, 4);
+  geo.rotateX(-Math.PI / 2);
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const d = Math.hypot(pos.getX(i), pos.getZ(i)) / radius;
+    pos.setY(i, 0.014 * d * d);
+  }
+  geo.computeVertexNormals();
+  return geo;
+}
+
 export function heatColor(norm) {
   const t = Math.max(0, Math.min(1, norm));
   const c = new THREE.Color();

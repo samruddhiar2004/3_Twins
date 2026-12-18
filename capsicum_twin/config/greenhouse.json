@@ -1,0 +1,105 @@
+{
+  "crop": "Capsicum annuum (sweet bell pepper)",
+  "mode": "greenhouse",
+  "transplant_date": "2026-10-02",
+  "target_mt_acre": 100,
+  "baseline_reference_t_ha": 107.4,
+  "cycle_days": 280,
+  "plant_density_m2": 3.0,
+  "base_temp_c": 10,
+  "upper_gdd_temp_c": 30,
+  "stages": [
+    {
+      "id": "establishment",
+      "dat": 0,
+      "gdd": 0,
+      "kc": 0.6,
+      "root_depth_m": 0.15
+    },
+    {
+      "id": "vegetative",
+      "dat": 15,
+      "gdd": 150,
+      "kc": 0.75,
+      "root_depth_m": 0.25
+    },
+    {
+      "id": "flowering",
+      "dat": 35,
+      "gdd": 350,
+      "kc": 0.95,
+      "root_depth_m": 0.35
+    },
+    {
+      "id": "fruit_set",
+      "dat": 50,
+      "gdd": 500,
+      "kc": 1.05,
+      "root_depth_m": 0.45
+    },
+    {
+      "id": "fruit_fill",
+      "dat": 70,
+      "gdd": 700,
+      "kc": 1.05,
+      "root_depth_m": 0.5
+    },
+    {
+      "id": "harvest",
+      "dat": 95,
+      "gdd": 950,
+      "kc": 0.9,
+      "root_depth_m": 0.5
+    }
+  ],
+  "soil": {
+    "fc": 0.3,
+    "wp": 0.15,
+    "p": 0.3,
+    "efficiency": 0.9
+  },
+  "nutrient_budget_kg_ha": {
+    "N": 250,
+    "P2O5": 250,
+    "K2O": 250
+  },
+  "nutrient_budget_status": "reference scenario only; soil/water tests and agronomist approval required",
+  "climate": {
+    "day_temp_c": [
+      21,
+      28
+    ],
+    "night_temp_c": [
+      16,
+      21
+    ],
+    "vpd_kpa": [
+      0.5,
+      1.3
+    ],
+    "rh_pct": [
+      60,
+      80
+    ]
+  },
+  "substrate": {
+    "feed_ec_ds_m": [
+      1.8,
+      2.5
+    ],
+    "feed_ph": [
+      5.5,
+      6.5
+    ],
+    "drain_fraction": [
+      0.15,
+      0.3
+    ]
+  },
+  "yield_scenario": {
+    "fruit_per_plant": 36,
+    "fruit_mass_g": 180,
+    "marketable_fraction": 0.85
+  },
+  "parameter_status": "provisional local calibration; targets not predictions"
+}

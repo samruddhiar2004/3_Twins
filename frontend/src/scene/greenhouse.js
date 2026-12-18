@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { buildCropZone } from './crops';
 import { addConnectedLine, buildFertigationRoom, buildScadaAndSolar, buildWeatherStation } from './infrastructure';
 import { buildIotDevices } from './iotDevices';
-import { createConcreteTexture, createCoolPadTexture, createLeafTextureSet, createSoilTexture } from './materials';
+import { createConcreteTexture, createCoolPadTexture, createLeafTextureSet, createSoilTexture, createWeedMatTexture } from './materials';
 
 /**
  * Full-scale 3-span commercial Venlo Glasshouse (36m x 26m) with:
@@ -30,6 +30,7 @@ export function buildCommercialGreenhouse({
   const soilTex = createSoilTexture(6, 2, 'red');
   const concreteTex = createConcreteTexture();
   const padTex = createCoolPadTexture();
+  const weedMatTex = createWeedMatTexture();
 
   // Exterior sunlit meadow grass surround + gravel service apron
   const siteGround = new THREE.Mesh(
@@ -42,7 +43,7 @@ export function buildCommercialGreenhouse({
 
   const apron = new THREE.Mesh(
     new THREE.BoxGeometry(46, 0.04, 36),
-    new THREE.MeshStandardMaterial({ color: 0xdbe1e8, roughness: 0.92 })
+    new THREE.MeshStandardMaterial({ color: 0xd6dce2, roughness: 0.92 })
   );
   apron.position.set(0, 0.02, -2);
   apron.receiveShadow = true;
@@ -54,14 +55,15 @@ export function buildCommercialGreenhouse({
   const ridgeH = 6.5;
 
   const steelMat = new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.72, roughness: 0.30 });
+  const galvMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.65, roughness: 0.32 });
   const mullionMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.5, roughness: 0.35 });
   // Realistic reflective commercial Venlo glass
   const glassMat = new THREE.MeshPhysicalMaterial({
     color: 0xb8dff2,
     transparent: true,
-    opacity: 0.32,
+    opacity: 0.30,
     roughness: 0.06,
-    metalness: 0.12,
+    metalness: 0.14,
     clearcoat: 1.0,
     clearcoatRoughness: 0.06,
     side: THREE.DoubleSide,
@@ -75,7 +77,7 @@ export function buildCommercialGreenhouse({
     side: THREE.DoubleSide,
   });
 
-  // Main concrete floor slab
+  // Main concrete floor slab + white breathable weed-mat fabric in the growing bays
   const slab = new THREE.Mesh(
     new THREE.BoxGeometry(ghW + 0.4, 0.08, ghL + 0.4),
     new THREE.MeshStandardMaterial({ map: concreteTex, roughness: 0.85 })
@@ -84,10 +86,38 @@ export function buildCommercialGreenhouse({
   slab.receiveShadow = true;
   scene.add(slab);
 
+  const weedFloor = new THREE.Mesh(
+    new THREE.BoxGeometry(34.2, 0.015, 16.5),
+    new THREE.MeshStandardMaterial({ map: weedMatTex, roughness: 0.86 })
+  );
+  weedFloor.position.set(0, 0.085, 2.1);
+  weedFloor.receiveShadow = true;
+  scene.add(weedFloor);
+
+  // Concrete perimeter dwarf stem-wall (real commercial greenhouse masonry base)
+  const curbMat = new THREE.MeshStandardMaterial({ color: 0xc8cfd6, roughness: 0.88 });
+  for (const cz of [-13.8, 11.8]) {
+    const curb = new THREE.Mesh(new THREE.BoxGeometry(ghW + 0.2, 0.44, 0.22), curbMat);
+    curb.position.set(0, 0.24, cz);
+    curb.castShadow = true;
+    curb.receiveShadow = true;
+    scene.add(curb);
+  }
+  for (const cx of [-18, 18]) {
+    const curb = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.44, ghL + 0.2), curbMat);
+    curb.position.set(cx, 0.24, -1.0);
+    curb.castShadow = true;
+    curb.receiveShadow = true;
+    scene.add(curb);
+  }
+
   // Entry Airlock Vestibule (West side)
   const airlock = new THREE.Mesh(new THREE.BoxGeometry(3.2, 3.2, 3.4), glassMat);
   airlock.position.set(-ghW / 2 - 1.6, 1.6, 7.5);
   scene.add(airlock);
+  const airlockRoof = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.12, 3.6), steelMat);
+  airlockRoof.position.set(-ghW / 2 - 1.6, 3.25, 7.5);
+  scene.add(airlockRoof);
 
   const spanXs = [-18, -6, 6, 18];
   const bayZs = [-13.8, -7.6, -1.4, 4.8, 11.8];
@@ -98,11 +128,48 @@ export function buildCommercialGreenhouse({
       col.position.set(x, colH / 2, z);
       col.castShadow = true;
       scene.add(col);
+      const basePlate = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.06, 0.34), galvMat);
+      basePlate.position.set(x, 0.10, z);
+      scene.add(basePlate);
     }
-    const gutter = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.18, ghL), steelMat);
+    const gutter = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.18, ghL), steelMat);
     gutter.position.set(x, colH, -1.0);
     scene.add(gutter);
   }
+
+  // Retractable Aluminized Thermal / Shade Screen + 3 HAF Horizontal Airflow Fans
+  const shadeExtended = (twin.solar_radiation_w_m2 || 0) > 420 || (twin.air_temp_c || 0) >= 28;
+  const shadeMat = new THREE.MeshStandardMaterial({ color: 0xf1f5f9, transparent: true, opacity: shadeExtended ? 0.36 : 0.12, roughness: 0.5, side: THREE.DoubleSide });
+  [-12.0, 0.0, 12.0].forEach((bx, bIdx) => {
+    const shade = new THREE.Mesh(new THREE.PlaneGeometry(11.4, shadeExtended ? 14.8 : 3.2), shadeMat);
+    shade.rotation.x = -Math.PI / 2;
+    shade.position.set(bx, 4.52, shadeExtended ? 2.0 : -4.2);
+    scene.add(shade);
+
+    // Overhead galvanized high-wire crop support bar (for Tomato & Capsicum trellis twine)
+    if (bIdx < 2) {
+      [-3.5, 0, 3.5].forEach((dx) => {
+        const wireBar = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 14.8, 6), galvMat);
+        wireBar.rotation.x = Math.PI / 2;
+        wireBar.position.set(bx + dx * 0.72, 4.12, 2.0);
+        scene.add(wireBar);
+      });
+    }
+
+    // Suspended HAF Horizontal Airflow Circulation Basket Fan
+    const hafDrum = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.26, 14, 1, true), steelMat);
+    hafDrum.rotation.x = Math.PI / 2;
+    hafDrum.position.set(bx, 3.65, -2.5);
+    const hafHub = new THREE.Group();
+    hafHub.position.set(bx, 3.65, -2.5);
+    for (let k = 0; k < 3; k++) {
+      const blade = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.07, 0.02), galvMat);
+      blade.rotation.z = (k / 3) * Math.PI;
+      hafHub.add(blade);
+    }
+    scene.add(hafDrum, hafHub);
+    spinningParts.push({ mesh: hafHub, axis: 'z', speed: 0.22 });
+  });
 
   // Gutter rainwater downspout routed to Rainwater Harvesting Tank
   addConnectedLine({
@@ -290,12 +357,17 @@ export function buildCommercialGreenhouse({
           scene.add(coirTop);
         }
       } else {
-        // Raised porous soil bed
+        // Raised porous soil bed with galvanized steel retaining edging
         const bed = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.28, bedLen), soilBedMat);
-        bed.position.set(x, 0.18, zMid);
+        bed.position.set(x, 0.20, zMid);
         bed.receiveShadow = true;
         bed.castShadow = true;
         scene.add(bed);
+        for (const sx of [-0.48, 0.48]) {
+          const edge = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.22, bedLen + 0.02), galvMat);
+          edge.position.set(x + sx, 0.19, zMid);
+          scene.add(edge);
+        }
       }
 
       // Twin Drip Irrigation Laterals along bed
@@ -416,5 +488,6 @@ export function buildCommercialGreenhouse({
     soilTex.dispose();
     concreteTex.dispose();
     padTex.dispose();
+    weedMatTex.dispose();
   };
 }

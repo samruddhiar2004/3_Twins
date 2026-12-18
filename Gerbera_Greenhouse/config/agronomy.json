@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0-pilot",
+  "crop": "gerbera",
+  "system": "greenhouse",
+  "model_id": "dtmi:adt:gerbera:GreenhouseGerbera;1",
+  "twin_prefix": "gergh",
+  "reference_weeks": 104,
+  "base_temp_c": null,
+  "fertigation_start_week": 3,
+  "reference_area_m2": 500,
+  "fertigation_products": [
+    {
+      "tank": "A",
+      "product": "Calcium nitrate",
+      "g_per_event_500m2": 700,
+      "n_pct": 15.5,
+      "p2o5_pct": 0,
+      "k2o_pct": 0
+    },
+    {
+      "tank": "A",
+      "product": "Potassium nitrate 13:0:46",
+      "g_per_event_500m2": 400,
+      "n_pct": 13,
+      "p2o5_pct": 0,
+      "k2o_pct": 46
+    },
+    {
+      "tank": "A",
+      "product": "Fe EDTA or sulphate",
+      "g_per_event_500m2": 20,
+      "n_pct": 0,
+      "p2o5_pct": 0,
+      "k2o_pct": 0
+    },
+    {
+      "tank": "B",
+      "product": "MAP 12:61:0",
+      "g_per_event_500m2": 300,
+      "n_pct": 12,
+      "p2o5_pct": 61,
+      "k2o_pct": 0
+    },
+    {
+      "tank": "B",
+      "product": "SOP 0:0:50",
+      "g_per_event_500m2": 700,
+      "n_pct": 0,
+      "p2o5_pct": 0,
+      "k2o_pct": 50
+    },
+    {
+      "tank": "B",
+      "product": "Magnesium sulphate",
+      "g_per_event_500m2": 700,
+      "n_pct": 0,
+      "p2o5_pct": 0,
+      "k2o_pct": 0
+    },
+    {
+      "tank": "B",
+      "product": "Manganese sulphate",
+      "g_per_event_500m2": 5,
+      "n_pct": 0,
+      "p2o5_pct": 0,
+      "k2o_pct": 0
+    },
+    {
+      "tank": "B",
+      "product": "Zinc sulphate",
+      "g_per_event_500m2": 3,
+      "n_pct": 0,
+      "p2o5_pct": 0,
+      "k2o_pct": 0
+    },
+    {
+      "tank": "B",
+      "product": "Copper sulphate",
+      "g_per_event_500m2": 3,
+      "n_pct": 0,
+      "p2o5_pct": 0,
+      "k2o_pct": 0
+    },
+    {
+      "tank": "B",
+      "product": "Sodium molybdate",
+      "g_per_event_500m2": 1,
+      "n_pct": 0,
+      "p2o5_pct": 0,
+      "k2o_pct": 0
+    },
+    {
+      "tank": "B",
+      "product": "Borax",
+      "g_per_event_500m2": 3,
+      "n_pct": 0,
+      "p2o5_pct": 0,
+      "k2o_pct": 0
+    }
+  ],
+  "alerts": {
+    "thrips_per_flower": 1,
+    "mites_per_leaf": 2,
+    "whitefly_per_leaf": 2,
+    "aphid_colony_fraction": 0.05,
+    "active_mines": 1,
+    "botrytis_hours": 8,
+    "rh85_hours": 8
+  },
+  "approval_required": true
+}

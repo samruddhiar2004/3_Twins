@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { AlertTriangle, ArrowUpRight, Building2, CheckCircle2, Trees } from 'lucide-react';
+import { AlertTriangle, ArrowUpRight, Building2, Droplets, Microscope, Sprout, Trees } from 'lucide-react';
 import { api } from '../api';
 
 function StatusDot({ level }) {
@@ -10,16 +10,16 @@ function StatusDot({ level }) {
 function EnvironmentPanel({ title, icon: Icon, cropsMap, onInspectField }) {
   const list = ['tomato', 'capsicum', 'gerbera'].map((c) => cropsMap?.[c]).filter(Boolean);
   return (
-    <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--border)', paddingBottom: 10 }}>
+    <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--border)', paddingBottom: 8 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <Icon size={17} color="#234B37" />
           <h2 style={{ margin: 0 }}>{title}</h2>
         </div>
-        <span style={{ fontSize: 11.5, color: 'var(--muted)', fontWeight: 500 }}>Open 3D →</span>
+        <span className="badge muted">{list.length} active zones</span>
       </div>
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
         {list.map((t) => {
           const alerts = t.alerts || [];
           const hasHigh = alerts.some((a) => a.level === 'high');
@@ -38,52 +38,50 @@ function EnvironmentPanel({ title, icon: Icon, cropsMap, onInspectField }) {
                 background: 'var(--bg)',
                 border: '1px solid var(--border)',
                 borderRadius: 8,
-                padding: '10px 14px',
+                padding: '9px 11px',
                 cursor: 'pointer',
-                display: 'flex',
-                flexDirection: 'column',
-                gap: 7,
+                display: 'grid',
+                gridTemplateColumns: '1.45fr 0.88fr 0.78fr 0.88fr 20px',
+                alignItems: 'center',
+                gap: 10,
               }}
             >
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 7, minWidth: 0 }}>
+              <div style={{ minWidth: 0 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 6, minWidth: 0 }}>
                   <StatusDot level={level} />
-                  <strong style={{ fontSize: 13.5, color: 'var(--text)' }}>
-                    {t.crop.charAt(0).toUpperCase() + t.crop.slice(1)}
-                  </strong>
-                  <span style={{ fontSize: 11, color: 'var(--muted)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                    · {t.stage.replace(/_/g, ' ')} (Day {t.dat})
-                  </span>
+                  <strong style={{ fontSize: 12.5, color: 'var(--text)', flexShrink: 0 }}>{t.crop.toUpperCase()}</strong>
+                  <span style={{ fontSize: 10.5, color: 'var(--muted)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>· {t.stage.replace(/_/g, ' ')} ({t.dat}d)</span>
                 </div>
-                <ArrowUpRight size={15} color="#747D76" style={{ flexShrink: 0 }} />
-              </div>
-
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 10 }}>
-                <div>
-                  <div style={{ fontSize: 10.5, color: 'var(--muted)' }}>Climate</div>
-                  <div style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--text)' }}>
-                    {t.air_temp_c ?? '--'}°C · {t.vpd_kpa ?? '--'} kPa
-                  </div>
-                </div>
-
-                <div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', gap: 6, fontSize: 10.5, color: 'var(--muted)' }}>
-                    <span>Moisture</span>
-                    <strong style={{ color: 'var(--text)' }}>{t.soil_vwc != null ? Number(t.soil_vwc).toFixed(2) : 'N/A'}</strong>
-                  </div>
-                  <div className="bar-meter" style={{ height: 5, marginTop: 4 }}>
-                    <div style={{ width: `${vwcPct}%`, background: level === 'unavail' ? '#6B7280' : '#234B37' }} />
-                  </div>
-                </div>
-
-                <div style={{ textAlign: 'right' }}>
-                  <div style={{ fontSize: 10.5, color: 'var(--muted)' }}>Est. Yield</div>
-                  <div style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--brand)' }}>
-                    {pred.predicted_yield ?? '--'}{' '}
-                    <span style={{ fontSize: 10, fontWeight: 500, color: 'var(--muted)' }}>{pred.unit?.split('/')[0]}</span>
-                  </div>
+                <div style={{ fontSize: 10.5, color: 'var(--muted)', marginTop: 2, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                  {t.farm?.area_m2} m² · {t.farm?.plant_count?.toLocaleString()} plants · {t.media}
                 </div>
               </div>
+
+              <div>
+                <div style={{ fontSize: 10, color: 'var(--muted)' }}>Climate / VPD</div>
+                <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--text)' }}>
+                  {t.air_temp_c ?? '--'}°C · {t.vpd_kpa ?? '--'} kPa
+                </div>
+              </div>
+
+              <div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 10, color: 'var(--muted)' }}>
+                  <span>VWC</span>
+                  <strong style={{ color: 'var(--text)' }}>{t.soil_vwc ?? 'N/A'}</strong>
+                </div>
+                <div className="bar-meter" style={{ height: 5 }}>
+                  <div style={{ width: `${vwcPct}%`, background: level === 'unavail' ? '#6B7280' : '#234B37' }} />
+                </div>
+              </div>
+
+              <div>
+                <div style={{ fontSize: 10, color: 'var(--muted)' }}>Yield &amp; Risk</div>
+                <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--text)' }}>
+                  {pred.predicted_yield ?? '--'} <span style={{ fontSize: 10, fontWeight: 500, color: 'var(--muted)' }}>{pred.unit?.split('/')[0]}</span>
+                </div>
+              </div>
+
+              <ArrowUpRight size={15} color="#747D76" />
             </button>
           );
         })}
@@ -101,8 +99,8 @@ export default function OverviewPanel({ onNavigateTwin }) {
 
   if (!ov) {
     return (
-      <div className="card" style={{ color: 'var(--muted)', fontSize: 13 }}>
-        Loading farm overview...
+      <div className="card" style={{ color: 'var(--muted)', fontSize: 12.5 }}>
+        Loading unified greenhouse &amp; open-field operational summary...
       </div>
     );
   }
@@ -114,75 +112,98 @@ export default function OverviewPanel({ onNavigateTwin }) {
   const totalWaterL = Math.round(all.reduce((s, t) => s + (t.irrigation?.gross_l_reference || 0), 0));
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 14, flex: 1, minHeight: 0 }}>
-      {/* Clean 3-Card Headline Summary */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 12 }}>
-        <div className="card" style={{ padding: '12px 16px' }}>
-          <div style={{ fontSize: 10.5, fontWeight: 600, color: 'var(--muted)' }}>TOTAL FARM FOOTPRINT</div>
-          <div style={{ fontSize: 20, fontWeight: 700, color: 'var(--text)', marginTop: 3 }}>{ov.total_area_m2.toLocaleString()} m²</div>
-          <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 2 }}>
-            {ov.total_zones_and_plots} active zones · {ov.total_plants.toLocaleString()} plants
-          </div>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 12, flex: 1, minHeight: 0 }}>
+      {/* Top Operational Answer Strip */}
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 10 }}>
+        <div className="card" style={{ padding: '10px 14px' }}>
+          <div style={{ fontSize: 10.5, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase' }}>Cultivated Footprint</div>
+          <div style={{ fontSize: 18, fontWeight: 700, color: 'var(--text)', marginTop: 3 }}>{ov.total_area_m2.toLocaleString()} m²</div>
+          <div style={{ fontSize: 11, color: 'var(--muted)' }}>GH {ov.greenhouse_area_m2} m² · OF {ov.open_field_area_m2} m²</div>
         </div>
-
-        <div className="card" style={{ padding: '12px 16px' }}>
-          <div style={{ fontSize: 10.5, fontWeight: 600, color: 'var(--muted)' }}>DAILY WATER &amp; SPORE LOAD</div>
-          <div style={{ fontSize: 20, fontWeight: 700, color: 'var(--brand)', marginTop: 3 }}>{totalWaterL.toLocaleString()} L/day</div>
-          <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 2 }}>
-            Mean airborne spore count: {avgSpore} /m³
-          </div>
+        <div className="card" style={{ padding: '10px 14px' }}>
+          <div style={{ fontSize: 10.5, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase' }}>Active Crop Zones</div>
+          <div style={{ fontSize: 18, fontWeight: 700, color: 'var(--text)', marginTop: 3 }}>{ov.total_zones_and_plots} Units</div>
+          <div style={{ fontSize: 11, color: 'var(--muted)' }}>{ov.total_plants.toLocaleString()} total plants tracked</div>
         </div>
-
-        <div className="card" style={{ padding: '12px 16px' }}>
-          <div style={{ fontSize: 10.5, fontWeight: 600, color: 'var(--muted)' }}>SYSTEM HEALTH</div>
-          <div style={{ fontSize: 20, fontWeight: 700, color: ov.active_alert_count > 0 ? 'var(--warn)' : 'var(--ok)', marginTop: 3 }}>
-            {ov.active_alert_count > 0 ? `${ov.active_alert_count} Attention Items` : 'All Zones Optimal'}
+        <div className="card" style={{ padding: '10px 14px' }}>
+          <div style={{ fontSize: 10.5, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase' }}>Irrigation Demand</div>
+          <div style={{ fontSize: 18, fontWeight: 700, color: 'var(--brand)', marginTop: 3 }}>{totalWaterL.toLocaleString()} L/day</div>
+          <div style={{ fontSize: 11, color: 'var(--muted)' }}>Stage-calibrated across 6 plots</div>
+        </div>
+        <div className="card" style={{ padding: '10px 14px' }}>
+          <div style={{ fontSize: 10.5, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase' }}>SporeCam Mean</div>
+          <div style={{ fontSize: 18, fontWeight: 700, color: avgSpore >= 300 ? 'var(--warn)' : 'var(--ok)', marginTop: 3 }}>{avgSpore} /m³</div>
+          <div style={{ fontSize: 11, color: 'var(--muted)' }}>Airborne inoculum (Simulated)</div>
+        </div>
+        <div className="card" style={{ padding: '10px 14px' }}>
+          <div style={{ fontSize: 10.5, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase' }}>Priority Alerts</div>
+          <div style={{ fontSize: 18, fontWeight: 700, color: ov.active_alert_count > 0 ? 'var(--danger)' : 'var(--ok)', marginTop: 3 }}>
+            {ov.active_alert_count} Active
           </div>
-          <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 2 }}>
-            {ov.active_alert_count > 0 ? 'Review priority alerts below' : 'Climate, soil & risk inside targets'}
-          </div>
+          <div style={{ fontSize: 11, color: 'var(--muted)' }}>Human-in-the-loop gate active</div>
         </div>
       </div>
 
-      {/* Side-by-Side Greenhouse & Open Field (Responsive!) */}
-      <div className="grid-eq" style={{ flex: '0 0 auto', gap: 14 }}>
+      {/* Main Split: Greenhouse vs Open-Field Operational Status */}
+      <div className="grid-2x2" style={{ gridTemplateColumns: '1fr 1fr', flex: '0 0 auto' }}>
         <EnvironmentPanel
-          title="Greenhouse (Venlo Polyhouse)"
+          title="Greenhouse Facility (Venlo Polyhouse)"
           icon={Building2}
           cropsMap={ov.greenhouse}
           onInspectField={(fid) => onNavigateTwin(fid, 'greenhouse')}
         />
         <EnvironmentPanel
-          title="Open Field (Cultivation Plots)"
+          title="Open-Field Cultivation Plots"
           icon={Trees}
           cropsMap={ov.open_field}
           onInspectField={(fid) => onNavigateTwin(fid, 'open_field')}
         />
       </div>
 
-      {/* Clean Priority Action Strip */}
-      <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8, marginTop: 'auto' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
-          <h2 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 6, fontSize: 13.5 }}>
-            {ov.priority_alerts.length > 0 ? <AlertTriangle size={15} color="#B7791F" /> : <CheckCircle2 size={15} color="#2E6F40" />}
-            {ov.priority_alerts.length > 0 ? 'Top Recommended Actions' : 'Operational Status'}
-          </h2>
-          <span style={{ fontSize: 11, color: 'var(--muted)' }}>Simulated telemetry · Human approval required for actions</span>
+      {/* Bottom: Operational Alerts & Immediate Operator Guidance */}
+      <div className="grid-2x2" style={{ gridTemplateColumns: '1.35fr 1fr', flex: 1 }}>
+        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <h2 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <AlertTriangle size={15} color="#B7791F" />
+              Active Alerts &amp; Recommended Operator Actions
+            </h2>
+            <span className="badge muted">Simulated Telemetry</span>
+          </div>
+          {ov.priority_alerts.length === 0 ? (
+            <div style={{ background: 'var(--brand-soft)', color: 'var(--ok)', padding: '12px 14px', borderRadius: 8, fontSize: 12.5, fontWeight: 600 }}>
+              All six greenhouse and open-field cultivation units are operating within configured climate, moisture, EC, and spore thresholds.
+            </div>
+          ) : (
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 6, overflowY: 'auto' }}>
+              {ov.priority_alerts.slice(0, 4).map((a, i) => (
+                <div key={i} className={`alert-item ${a.level}`} style={{ marginBottom: 0 }}>
+                  <strong>{a.farm_name}</strong> · {a.code}: {a.action}
+                </div>
+              ))}
+            </div>
+          )}
         </div>
 
-        {ov.priority_alerts.length === 0 ? (
-          <div style={{ fontSize: 12.5, color: 'var(--ok)', fontWeight: 500 }}>
-            All greenhouse bays and open-field plots are operating smoothly inside their target climate, root-zone, and disease thresholds.
+        <div className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 8 }}>
+          <h2 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
+            <Sprout size={15} color="#234B37" />
+            Data Provenance &amp; Safety Standard
+          </h2>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, fontSize: 11.5 }}>
+            <div style={{ background: 'var(--bg)', padding: '8px 10px', borderRadius: 7, border: '1px solid var(--border)' }}>
+              <strong style={{ color: 'var(--brand)' }}><Droplets size={12} style={{ verticalAlign: -2 }} /> Telemetry Source</strong>
+              <div style={{ color: 'var(--muted)', marginTop: 2 }}>Simulated diurnal &amp; stress replay (Azure IoT ready)</div>
+            </div>
+            <div style={{ background: 'var(--bg)', padding: '8px 10px', borderRadius: 7, border: '1px solid var(--border)' }}>
+              <strong style={{ color: 'var(--brand)' }}><Microscope size={12} style={{ verticalAlign: -2 }} /> SporeCam Rule</strong>
+              <div style={{ color: 'var(--muted)', marginTop: 2 }}>Spore load ≠ confirmed infection; requires leaf verify</div>
+            </div>
           </div>
-        ) : (
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 10 }}>
-            {ov.priority_alerts.slice(0, 2).map((a, i) => (
-              <div key={i} className={`alert-item ${a.level}`} style={{ marginBottom: 0 }}>
-                <strong>{a.farm_name}</strong>: {a.action}
-              </div>
-            ))}
+          <div style={{ fontSize: 11, color: 'var(--muted)' }}>
+            Click any crop row above to open its 3D Digital Twin zone, or use the left navigation for Soil/Fertigation, SporeCam microscopy, and AI Intelligence.
           </div>
-        )}
+        </div>
       </div>
     </div>
   );

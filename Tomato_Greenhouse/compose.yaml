@@ -1,0 +1,11 @@
+services:
+  twin:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      API_TOKEN: ${API_TOKEN:?set API_TOKEN}
+      ENABLE_HTTP_INGEST: 'true'
+      SQLITE_PATH: /srv/data/tomato.sqlite
+    volumes: ["state:/srv/data"]
+volumes:
+  state:

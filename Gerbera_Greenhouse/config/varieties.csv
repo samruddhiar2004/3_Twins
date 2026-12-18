@@ -1,0 +1,11 @@
+cultivar,colour,source,calibration_status
+YCD-1,verify,TNAU,required
+YCD-2,verify,TNAU,required
+Ruby Red,red,TNAU,required
+Sangria,red,TNAU,required
+Supernova,yellow,TNAU,required
+Mammut,yellow,TNAU,required
+Rosalin,rose,TNAU,required
+Pink Elegance,pink,TNAU,required
+Carrera,orange,TNAU,required
+Snow Flake,cream,TNAU,required

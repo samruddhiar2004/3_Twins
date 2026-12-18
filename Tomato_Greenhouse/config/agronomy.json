@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0-pilot",
+  "system": "greenhouse",
+  "model_id": "dtmi:adt:tomato:GreenhouseTomato;1",
+  "twin_prefix": "tomgh",
+  "base_temp_c": 10,
+  "reference_days": 138,
+  "total_kg_ha": [
+    300,
+    150,
+    150
+  ],
+  "basal_kg_ha": [
+    0,
+    0,
+    0
+  ],
+  "nutrient_segments": [
+    {
+      "start": 15,
+      "end": 45,
+      "kg_ha": [
+        45,
+        15,
+        15
+      ]
+    },
+    {
+      "start": 47,
+      "end": 76,
+      "kg_ha": [
+        120,
+        60,
+        60
+      ]
+    },
+    {
+      "start": 77,
+      "end": 107,
+      "kg_ha": [
+        90,
+        60,
+        60
+      ]
+    },
+    {
+      "start": 108,
+      "end": 138,
+      "kg_ha": [
+        45,
+        15,
+        15
+      ]
+    }
+  ],
+  "approval_required": true
+}

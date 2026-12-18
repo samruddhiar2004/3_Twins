@@ -1,0 +1,15 @@
+{
+ "@context":"dtmi:dtdl:context;2",
+ "@id":"dtmi:adt:CapsicumZone;1",
+ "@type":"Interface",
+ "displayName":"CapsicumZone",
+ "contents":[
+ {"@type":"Property","name":"productionMode","schema":"string"},
+ {"@type":"Property","name":"stage","schema":"string"},
+ {"@type":"Property","name":"areaM2","schema":"double"},
+ {"@type":"Property","name":"targetKg","schema":"double"},
+ {"@type":"Property","name":"lastUpdatedUtc","schema":"dateTime"},
+ {"@type":"Property","name":"modelVersion","schema":"string"},
+ {"@type":"Relationship","name":"containsDevice"}
+ ]
+}

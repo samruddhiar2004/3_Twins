@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { createSolarCellTexture } from './materials';
 
 /**
  * Add a physically routed pipeline or electrical conduit with subtle directional flow markers.
@@ -53,28 +54,49 @@ export function buildFertigationRoom({ scene, twin, flowPaths, onRegisterClick }
   floorPad.receiveShadow = true;
   scene.add(floorPad);
 
+  // Structural corner mullions & top fascia beam for Fertigation room
+  for (const fx of [-14.6, -8.5, -2.4]) {
+    for (const fz of [-12.6, -7.8]) {
+      const post = new THREE.Mesh(new THREE.BoxGeometry(0.12, 3.6, 0.12), frameMat);
+      post.position.set(fx, 1.8, fz);
+      scene.add(post);
+    }
+  }
+  const fertFascia = new THREE.Mesh(new THREE.BoxGeometry(12.3, 0.14, 4.9), frameMat);
+  fertFascia.position.set(-8.5, 3.6, -10.2);
+  scene.add(fertFascia);
+
   const fert = twin.fertigation_plan || {};
   const irr = twin.irrigation || {};
 
-  // 1. Raw Water Tank + Rainwater Harvesting Tank
+  // 1. Raw Water Tank + Rainwater Harvesting Tank + Sight-Glass Level Tubes
   const tanks = [
-    { x: -13.3, z: -10.8, r: 0.78, h: 2.4, col: 0x0284c7, title: 'Raw Water Reservoir (5,000 L)', hw: 'HDPE UV-Stabilized Storage + Level Transmitter' },
-    { x: -11.4, z: -10.8, r: 0.62, h: 2.1, col: 0x0369a1, title: 'Rainwater Harvesting Tank (3,000 L)', hw: 'Roof Gutter Downspout Collector + First-Flush Diverter' },
-    { x: -7.8, z: -10.8, r: 0.50, h: 1.75, col: 0x0d9488, title: 'Tank A — Calcium & Iron Concentrate', hw: 'Calcium Nitrate + KNO3 + Fe-EDTA + Dosatron Injector' },
-    { x: -6.4, z: -10.8, r: 0.50, h: 1.75, col: 0x15803d, title: 'Tank B — Phosphate, Sulfate & Micros', hw: 'MAP + MKP + SOP + MgSO4 + Trace Elements' },
-    { x: -5.0, z: -10.8, r: 0.40, h: 1.45, col: 0xd97706, title: 'Acid / pH Buffer Tank', hw: 'Dilute Acid Dosing Reservoir (Review-Only)' },
+    { x: -13.3, z: -10.8, r: 0.78, h: 2.4, col: 0x0284c7, fill: 0.82, title: 'Raw Water Reservoir (5,000 L)', hw: 'HDPE UV-Stabilized Storage + Level Transmitter' },
+    { x: -11.4, z: -10.8, r: 0.62, h: 2.1, col: 0x0369a1, fill: 0.76, title: 'Rainwater Harvesting Tank (3,000 L)', hw: 'Roof Gutter Downspout Collector + First-Flush Diverter' },
+    { x: -7.8, z: -10.8, r: 0.50, h: 1.75, col: 0x0d9488, fill: 0.85, title: 'Tank A — Calcium & Iron Concentrate', hw: 'Calcium Nitrate + KNO3 + Fe-EDTA + Dosatron Injector' },
+    { x: -6.4, z: -10.8, r: 0.50, h: 1.75, col: 0x15803d, fill: 0.80, title: 'Tank B — Phosphate, Sulfate & Micros', hw: 'MAP + MKP + SOP + MgSO4 + Trace Elements' },
+    { x: -5.0, z: -10.8, r: 0.40, h: 1.45, col: 0xd97706, fill: 0.68, title: 'Acid / pH Buffer Tank', hw: 'Dilute Acid Dosing Reservoir (Review-Only)' },
   ];
 
   tanks.forEach((tk) => {
     const body = new THREE.Mesh(
-      new THREE.CylinderGeometry(tk.r, tk.r, tk.h, 20),
-      new THREE.MeshPhysicalMaterial({ color: tk.col, roughness: 0.28, clearcoat: 0.4 })
+      new THREE.CylinderGeometry(tk.r, tk.r, tk.h, 24),
+      new THREE.MeshPhysicalMaterial({ color: tk.col, roughness: 0.25, clearcoat: 0.45 })
     );
     body.position.set(tk.x, tk.h / 2 + 0.08, tk.z);
     body.castShadow = true;
     scene.add(body);
 
-    const lid = new THREE.Mesh(new THREE.CylinderGeometry(tk.r * 0.4, tk.r * 0.4, 0.1, 12), frameMat);
+    // Ribbed structural hoops + sight-glass gauge on front face
+    const hoop = new THREE.Mesh(new THREE.CylinderGeometry(tk.r + 0.02, tk.r + 0.02, 0.06, 24), frameMat);
+    hoop.position.set(tk.x, tk.h * 0.52, tk.z);
+    const sight = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, tk.h * 0.78, 8), new THREE.MeshStandardMaterial({ color: 0xe2e8f0 }));
+    sight.position.set(tk.x, tk.h * 0.48, tk.z + tk.r + 0.02);
+    const sightFill = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, tk.h * 0.74 * tk.fill, 8), new THREE.MeshBasicMaterial({ color: 0x38bdf8 }));
+    sightFill.position.set(tk.x, 0.14 + (tk.h * 0.74 * tk.fill) / 2, tk.z + tk.r + 0.03);
+    scene.add(hoop, sight, sightFill);
+
+    const lid = new THREE.Mesh(new THREE.CylinderGeometry(tk.r * 0.4, tk.r * 0.4, 0.1, 14), frameMat);
     lid.position.set(tk.x, tk.h + 0.12, tk.z);
     scene.add(lid);
 
@@ -232,21 +254,28 @@ export function buildScadaAndSolar({ scene, twin, flowPaths, onRegisterClick }) 
     ],
   });
 
-  // Solar PV Array outside back wall (5 ground-mounted bifacial tables)
+  // Solar PV Array outside back wall (5 ground-mounted monocrystalline bifacial tables)
+  const solarTex = createSolarCellTexture();
   for (let i = 0; i < 5; i++) {
     const px = -1.5 + i * 3.1;
+    const panelFrame = new THREE.Mesh(new THREE.BoxGeometry(2.72, 0.05, 1.82), new THREE.MeshStandardMaterial({ color: 0xcbd5e1, metalness: 0.7, roughness: 0.25 }));
+    panelFrame.position.set(px, 1.54, -15.6);
+    panelFrame.rotation.x = 0.44;
+    panelFrame.castShadow = true;
     const panel = new THREE.Mesh(
-      new THREE.BoxGeometry(2.6, 0.07, 1.7),
-      new THREE.MeshPhysicalMaterial({ color: 0x1e3a8a, metalness: 0.6, roughness: 0.16, clearcoat: 0.75 })
+      new THREE.BoxGeometry(2.6, 0.06, 1.7),
+      new THREE.MeshPhysicalMaterial({ map: solarTex, color: 0xffffff, metalness: 0.35, roughness: 0.14, clearcoat: 0.85 })
     );
-    panel.position.set(px, 1.55, -15.6);
+    panel.position.set(px, 1.56, -15.6);
     panel.rotation.x = 0.44;
     panel.castShadow = true;
-    scene.add(panel);
+    scene.add(panelFrame, panel);
 
-    const post = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.07, 1.55, 6), frameMat);
-    post.position.set(px, 0.78, -15.6);
-    scene.add(post);
+    for (const dx of [-0.95, 0.95]) {
+      const post = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.055, 1.55, 6), frameMat);
+      post.position.set(px + dx, 0.78, -15.6);
+      scene.add(post);
+    }
 
     onRegisterClick(panel, {
       category: 'Solar Energy',

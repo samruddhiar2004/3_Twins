@@ -1,0 +1,22 @@
+{
+  "gergh-demo": {
+    "devices": [
+      "gergh-device01"
+    ],
+    "cultivar": "YCD-1 demo",
+    "flower_color": "pink",
+    "transplant_date": "2026-10-02",
+    "bed_area_m2": 500,
+    "gross_area_m2": 750,
+    "plant_count": 4500,
+    "soil_calibrated": false,
+    "fc": 0.32,
+    "pwp": 0.15,
+    "saturation_vwc": 0.42,
+    "ec_alert_ds_m": null,
+    "gh_water_model": null,
+    "fertigation_approved": false,
+    "grade_min_stem_cm": null,
+    "grade_min_diameter_cm": null
+  }
+}

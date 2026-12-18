@@ -5,7 +5,7 @@ function ArcGauge({ label, value, unit, optMin, optMax, absMin, absMax }) {
   const num = valid ? Number(value) : optMin;
   const frac = Math.max(0.03, Math.min(1, (num - absMin) / Math.max(0.001, absMax - absMin)));
   const inOpt = valid && num >= optMin && num <= optMax;
-  const col = !valid ? '#6B7280' : inOpt ? '#2E6F40' : '#B7791F';
+  const col = !valid ? '#94a3b8' : inOpt ? '#16a34a' : '#d97706';
 
   const r = 32;
   const circ = Math.PI * r;
@@ -40,9 +40,9 @@ function GroupedCropBarGraph({ cropsMap, fallbackTwin }) {
       name: n.charAt(0).toUpperCase() + n.slice(1),
       valText: `${pred.predicted_yield ?? '--'} ${pred.unit || ''}`,
       bars: [
-        { v: yieldPct, col: '#234B37', lbl: 'Yield' },
-        { v: waterPct, col: '#2B6CB0', lbl: 'Moisture' },
-        { v: healthPct, col: '#78977A', lbl: 'Health' },
+        { v: yieldPct, col: '#16a34a', lbl: 'Yield' },
+        { v: waterPct, col: '#0284c7', lbl: 'Moisture' },
+        { v: healthPct, col: '#0d9488', lbl: 'Health' },
       ],
     };
   });
@@ -56,9 +56,9 @@ function GroupedCropBarGraph({ cropsMap, fallbackTwin }) {
   return (
     <div>
       <div style={{ display: 'flex', gap: 14, fontSize: 11, color: '#475569', marginBottom: 6 }}>
-        <span className="leg-dot"><i style={{ background: '#234B37' }} /> Yield % Target</span>
-        <span className="leg-dot"><i style={{ background: '#2B6CB0' }} /> Moisture Ks %</span>
-        <span className="leg-dot"><i style={{ background: '#78977A' }} /> Disease Safety %</span>
+        <span className="leg-dot"><i style={{ background: '#16a34a' }} /> Yield % Target</span>
+        <span className="leg-dot"><i style={{ background: '#0284c7' }} /> Moisture Ks %</span>
+        <span className="leg-dot"><i style={{ background: '#0d9488' }} /> Disease Safety %</span>
       </div>
       <svg width="100%" viewBox={`0 0 ${W} ${H}`} style={{ background: '#f8fafc', borderRadius: 10, border: '1px solid #e5e7eb' }}>
         {[25, 50, 75, 100].map((pct) => {
@@ -133,29 +133,29 @@ function ShadedAreaTrend({ history }) {
   return (
     <div>
       <div style={{ display: 'flex', gap: 14, fontSize: 11, color: '#475569', marginBottom: 6 }}>
-        <span className="leg-dot"><i style={{ background: '#B83A3A' }} /> Temp ({sTemp.latest}°C)</span>
-        <span className="leg-dot"><i style={{ background: '#2B6CB0' }} /> VPD ({sVpd.latest} kPa)</span>
-        <span className="leg-dot"><i style={{ background: '#234B37' }} /> VWC ({sVwc.latest})</span>
+        <span className="leg-dot"><i style={{ background: '#dc2626' }} /> Temp ({sTemp.latest}°C)</span>
+        <span className="leg-dot"><i style={{ background: '#0284c7' }} /> VPD ({sVpd.latest} kPa)</span>
+        <span className="leg-dot"><i style={{ background: '#16a34a' }} /> VWC ({sVwc.latest})</span>
       </div>
-      <svg width="100%" viewBox={`0 0 ${W} ${H}`} style={{ background: '#F7F8F5', borderRadius: 8, border: '1px solid #E1E4DD' }}>
+      <svg width="100%" viewBox={`0 0 ${W} ${H}`} style={{ background: '#f8fafc', borderRadius: 10, border: '1px solid #e5e7eb' }}>
         <defs>
           <linearGradient id="gTemp" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#B83A3A" stopOpacity="0.16" />
-            <stop offset="100%" stopColor="#B83A3A" stopOpacity="0.01" />
+            <stop offset="0%" stopColor="#dc2626" stopOpacity="0.22" />
+            <stop offset="100%" stopColor="#dc2626" stopOpacity="0.01" />
           </linearGradient>
           <linearGradient id="gVpd" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#2B6CB0" stopOpacity="0.16" />
-            <stop offset="100%" stopColor="#2B6CB0" stopOpacity="0.01" />
+            <stop offset="0%" stopColor="#0284c7" stopOpacity="0.20" />
+            <stop offset="100%" stopColor="#0284c7" stopOpacity="0.01" />
           </linearGradient>
         </defs>
         {[0.25, 0.5, 0.75].map((f) => (
-          <line key={f} x1={padL} x2={W - padR} y1={padT + f * (H - padT - padB)} y2={padT + f * (H - padT - padB)} stroke="#E1E4DD" strokeDasharray="3 3" />
+          <line key={f} x1={padL} x2={W - padR} y1={padT + f * (H - padT - padB)} y2={padT + f * (H - padT - padB)} stroke="#e2e8f0" strokeDasharray="3 3" />
         ))}
         <polygon points={sTemp.areaPts} fill="url(#gTemp)" />
         <polygon points={sVpd.areaPts} fill="url(#gVpd)" />
-        <polyline fill="none" stroke="#B83A3A" strokeWidth="2.1" points={sTemp.linePts} />
-        <polyline fill="none" stroke="#2B6CB0" strokeWidth="2.1" points={sVpd.linePts} />
-        <polyline fill="none" stroke="#234B37" strokeWidth="2.1" points={sVwc.linePts} />
+        <polyline fill="none" stroke="#dc2626" strokeWidth="2.2" points={sTemp.linePts} />
+        <polyline fill="none" stroke="#0284c7" strokeWidth="2.2" points={sVpd.linePts} />
+        <polyline fill="none" stroke="#16a34a" strokeWidth="2.2" points={sVwc.linePts} />
         <text x={padL} y={H - 6} fontSize="9.5" fill="#64748b">-{rows.length}h</text>
         <text x={W - padR} y={H - 6} textAnchor="end" fontSize="9.5" fill="#64748b">Now (Simulated)</text>
       </svg>

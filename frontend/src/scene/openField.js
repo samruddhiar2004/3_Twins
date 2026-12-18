@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { buildCropZone, buildRealisticTree } from './crops';
 import { addConnectedLine, buildWeatherStation } from './infrastructure';
 import { buildIotDevices } from './iotDevices';
-import { createLeafTextureSet, createSoilTexture, openFieldHeight } from './materials';
+import { createLeafTextureSet, createSoilTexture, createSolarCellTexture, openFieldHeight } from './materials';
 
 /**
  * Build realistic Open-Field Agricultural Site with contoured natural soil terrain,
@@ -28,8 +28,8 @@ export function buildOpenFieldSite({
   const fieldSoilTex = createSoilTexture(14, 12, 'loam');
   const redBedTex = createSoilTexture(6, 2, 'red');
 
-  // Natural contoured terrain (NO flat grid floor!)
-  const terrainGeo = new THREE.PlaneGeometry(82, 70, 56, 48);
+  // Natural contoured terrain (wider agricultural meadow surround + tilled central farm block)
+  const terrainGeo = new THREE.PlaneGeometry(115, 95, 64, 52);
   terrainGeo.rotateX(-Math.PI / 2);
   const posAttr = terrainGeo.attributes.position;
   for (let i = 0; i < posAttr.count; i++) {
@@ -45,6 +45,48 @@ export function buildOpenFieldSite({
   );
   terrain.receiveShadow = true;
   scene.add(terrain);
+
+  // Subtle green grass verge outside the farm fence
+  const vergeMat = new THREE.MeshStandardMaterial({ color: 0x7c9668, roughness: 0.95 });
+  for (const [vx, vz, vw, vd] of [
+    [0, -24, 92, 12],
+    [0, 21, 92, 14],
+    [-29, 0, 16, 48],
+    [29, 0, 16, 48],
+  ]) {
+    const verge = new THREE.Mesh(new THREE.BoxGeometry(vw, 0.08, vd), vergeMat);
+    verge.position.set(vx, 0.02, vz);
+    verge.receiveShadow = true;
+    scene.add(verge);
+  }
+
+  // Farm Perimeter Post-and-Wire Fence (meaningful plot boundary)
+  const postMat = new THREE.MeshStandardMaterial({ color: 0x6b5139, roughness: 0.9 });
+  const wireMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.65 });
+  const addFenceRun = (x0, z0, x1, z1, steps) => {
+    for (let s = 0; s <= steps; s++) {
+      const fx = x0 + ((x1 - x0) * s) / steps;
+      const fz = z0 + ((z1 - z0) * s) / steps;
+      const fy = openFieldHeight(fx, fz);
+      const fp = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.06, 1.15, 6), postMat);
+      fp.position.set(fx, fy + 0.55, fz);
+      fp.castShadow = true;
+      scene.add(fp);
+    }
+    const len = Math.hypot(x1 - x0, z1 - z0);
+    const ang = Math.atan2(x1 - x0, z1 - z0);
+    for (const wy of [0.45, 0.88]) {
+      const rail = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, len, 5), wireMat);
+      rail.rotation.x = Math.PI / 2;
+      rail.rotation.z = -ang;
+      rail.position.set((x0 + x1) / 2, wy + 0.1, (z0 + z1) / 2);
+      scene.add(rail);
+    }
+  };
+  addFenceRun(-21.5, -18.5, 21.5, -18.5, 11);
+  addFenceRun(-21.5, 13.5, 21.5, 13.5, 11);
+  addFenceRun(-21.5, -18.5, -21.5, 13.5, 8);
+  addFenceRun(21.5, -18.5, 21.5, 13.5, 8);
 
   // Compacted farm access paths separating the 3 plots
   const pathMat = new THREE.MeshStandardMaterial({ color: 0xc2b29b, roughness: 0.92 });
@@ -102,25 +144,103 @@ export function buildOpenFieldSite({
   filterUnit.position.set(-8.2, 0.7, -14.2);
   scene.add(tankA, tankB, filterUnit);
 
-  // Solar PV Pump Array
+  // Lined Geomembrane Farm Pond / Dugout Reservoir (North-West corner feeding the raw tank)
+  const bund = new THREE.Mesh(
+    new THREE.BoxGeometry(6.8, 0.48, 5.2),
+    new THREE.MeshStandardMaterial({ color: 0x6b5a46, roughness: 0.94 })
+  );
+  bund.position.set(-19.2, 0.18, -14.2);
+  bund.receiveShadow = true;
+  scene.add(bund);
+  const pondLiner = new THREE.Mesh(
+    new THREE.BoxGeometry(5.6, 0.52, 4.0),
+    new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.55 })
+  );
+  pondLiner.position.set(-19.2, 0.19, -14.2);
+  scene.add(pondLiner);
+  const pondWater = new THREE.Mesh(
+    new THREE.PlaneGeometry(5.3, 3.7),
+    new THREE.MeshPhysicalMaterial({ color: 0x0e7490, roughness: 0.12, metalness: 0.15, clearcoat: 0.9 })
+  );
+  pondWater.rotation.x = -Math.PI / 2;
+  pondWater.position.set(-19.2, 0.46, -14.2);
+  scene.add(pondWater);
+  addConnectedLine({ scene, points: [[-16.8, 0.42, -14.2], [-13.8, 0.45, -14.2]], color: 0x0284c7, radius: 0.045, pulseCount: 3, speed: 0.25, flowPaths });
+  onRegisterClick(pondWater, {
+    category: 'Water Harvesting',
+    title: 'HDPE-Lined Rainwater Farm Pond (120,000 L)',
+    status: 'RECHARGED (SIMULATED)',
+    hardware: '500-Micron Geomembrane Pond + Silt Trap + Suction Intake',
+    data_source: 'Simulated telemetry',
+    metrics: [
+      { label: 'Pond Depth', value: '2.4', unit: 'm' },
+      { label: 'Daily ETo Ref', value: twin.irrigation?.gross_l_reference ?? '--', unit: 'L/day' },
+    ],
+  });
+
+  // Solar PV Pump Array with realistic PV wafer grid texture
+  const solarTex = createSolarCellTexture();
   for (let s = 0; s < 3; s++) {
+    const pvFrame = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.05, 1.6), new THREE.MeshStandardMaterial({ color: 0xcbd5e1, metalness: 0.7 }));
+    pvFrame.position.set(-2.5 + s * 2.6, 1.54, -14.5);
+    pvFrame.rotation.x = 0.42;
     const pv = new THREE.Mesh(
       new THREE.BoxGeometry(2.2, 0.06, 1.5),
-      new THREE.MeshPhysicalMaterial({ color: 0x1e3a8a, metalness: 0.6, clearcoat: 0.7 })
+      new THREE.MeshPhysicalMaterial({ map: solarTex, color: 0xffffff, metalness: 0.35, roughness: 0.15, clearcoat: 0.85 })
     );
-    pv.position.set(-2.5 + s * 2.6, 1.55, -14.5);
+    pv.position.set(-2.5 + s * 2.6, 1.56, -14.5);
     pv.rotation.x = 0.42;
     pv.castShadow = true;
-    scene.add(pv);
+    const pvPost = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.055, 1.5, 6), steelMat);
+    pvPost.position.set(-2.5 + s * 2.6, 0.75, -14.5);
+    scene.add(pvFrame, pv, pvPost);
     onRegisterClick(pv, {
       category: 'Solar Energy',
       title: `Open-Field Solar Irrigation PV #${s + 1}`,
       status: 'GENERATING (SIMULATED)',
-      hardware: '3 kWp Solar Pump Array + VFD Pump Controller',
+      hardware: '3 kWp Monocrystalline Solar Pump Array + VFD Pump Controller',
       data_source: 'Simulated telemetry',
       metrics: [{ label: 'Solar Rad', value: twin.solar_radiation_w_m2 ?? 620, unit: 'W/m²' }],
     });
   }
+
+  // Open-Sided Field Grading & Harvest Crate Shelter (North-East header pad)
+  const shedPad = new THREE.Mesh(new THREE.BoxGeometry(7.2, 0.14, 4.4), new THREE.MeshStandardMaterial({ color: 0xdbe2e8, roughness: 0.88 }));
+  shedPad.position.set(11.5, 0.10, -14.2);
+  shedPad.receiveShadow = true;
+  scene.add(shedPad);
+  for (const sx of [8.2, 14.8]) {
+    for (const sz of [-16.1, -12.3]) {
+      const col = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.07, 2.7, 8), steelMat);
+      col.position.set(sx, 1.45, sz);
+      col.castShadow = true;
+      scene.add(col);
+    }
+  }
+  const shedRoof = new THREE.Mesh(new THREE.BoxGeometry(7.6, 0.09, 4.8), new THREE.MeshStandardMaterial({ color: 0x475569, metalness: 0.55, roughness: 0.35 }));
+  shedRoof.position.set(11.5, 2.85, -14.2);
+  shedRoof.rotation.x = 0.08;
+  shedRoof.castShadow = true;
+  scene.add(shedRoof);
+  // Harvest crates stacked neatly inside shelter
+  const crateMat = new THREE.MeshStandardMaterial({ color: 0x234b37, roughness: 0.65 });
+  for (let c = 0; c < 4; c++) {
+    const crate = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.35, 0.44), crateMat);
+    crate.position.set(9.8 + (c % 2) * 0.72, 0.35 + Math.floor(c / 2) * 0.36, -14.2);
+    crate.castShadow = true;
+    scene.add(crate);
+  }
+  onRegisterClick(shedRoof, {
+    category: 'Post-Harvest Staging',
+    title: 'Field Grading & Crate Shade Canopy',
+    status: 'OPERATIONAL',
+    hardware: 'Galvanized Field Grading Canopy + Ventilated Harvest Crates',
+    data_source: 'Facility layout',
+    metrics: [
+      { label: 'Capacity', value: '48', unit: 'crates/batch' },
+      { label: 'Shade Temp', value: twin.air_temp_c ? (twin.air_temp_c - 2.1).toFixed(1) : '--', unit: '°C' },
+    ],
+  });
 
   // PVC Main & Sub-main Header + Drip Pipeline
   addConnectedLine({ scene, points: [[-13.8, 0.4, -13.0], [-8.2, 0.35, -13.0], [-8.2, 0.2, -9.0]], color: 0x0284c7, radius: 0.048, pulseCount: 4, speed: 0.25, flowPaths });
@@ -139,17 +259,40 @@ export function buildOpenFieldSite({
   const emitterMat = new THREE.MeshStandardMaterial({ color: triggers.irrigationOpen ? 0x0ea5e9 : 0x0284c7, roughness: 0.3 });
   const valveMat = new THREE.MeshStandardMaterial({ color: triggers.irrigationOpen ? 0x16a34a : 0xdc2626 });
 
-  const buildFieldRidges = (xCenters, zStart, zEnd, plantStep, useMulch) => {
+  const buildFieldRidges = (xCenters, zStart, zEnd, plantStep, useMulch, trellisH = 0) => {
     const list = [];
     const len = zEnd - zStart;
     const zMid = (zStart + zEnd) / 2;
+    const bambooMat = new THREE.MeshStandardMaterial({ color: 0x9c8256, roughness: 0.85 });
+    const trellisWireMat = new THREE.MeshStandardMaterial({ color: 0xcbd5e1, metalness: 0.6 });
     xCenters.forEach((x) => {
       const yTerrain = openFieldHeight(x, zMid);
-      const ridge = new THREE.Mesh(new THREE.BoxGeometry(0.85, 0.24, len), ridgeMat);
-      ridge.position.set(x, yTerrain + 0.09, zMid);
+      const ridge = new THREE.Mesh(new THREE.BoxGeometry(0.86, 0.22, len), ridgeMat);
+      ridge.position.set(x, yTerrain + 0.08, zMid);
       ridge.receiveShadow = true;
       ridge.castShadow = true;
       scene.add(ridge);
+
+      // Sloped furrow soil shoulders so raised beds blend naturally into plowed ground
+      for (const sx of [-0.47, 0.47]) {
+        const shoulder = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.12, len), ridgeMat);
+        shoulder.position.set(x + sx, yTerrain + 0.04, zMid);
+        shoulder.rotation.z = sx < 0 ? 0.55 : -0.55;
+        scene.add(shoulder);
+      }
+
+      if (trellisH > 0) {
+        for (const tz of [zStart + 0.2, zStart + len * 0.34, zStart + len * 0.67, zEnd - 0.2]) {
+          const post = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.032, trellisH, 6), bambooMat);
+          post.position.set(x, yTerrain + trellisH / 2 + 0.15, tz);
+          post.castShadow = true;
+          scene.add(post);
+        }
+        const topWire = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, len, 5), trellisWireMat);
+        topWire.rotation.x = Math.PI / 2;
+        topWire.position.set(x, yTerrain + trellisH + 0.1, zMid);
+        scene.add(topWire);
+      }
 
       const valve = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.14, 0.14), valveMat);
       valve.position.set(x, yTerrain + 0.24, zStart - 0.35);
@@ -183,19 +326,20 @@ export function buildOpenFieldSite({
 
   const placements = [];
   if (viewMode === 'unified') {
-    const tPos = buildFieldRidges([-15.5, -13.1, -10.7, -8.3], -7.5, 9.5, 0.78, true);
+    const tPos = buildFieldRidges([-15.5, -13.1, -10.7, -8.3], -7.5, 9.5, 0.78, true, 1.55);
     buildCropZone({ scene, crop: 'tomato', twinData: cropsData.tomato || twin, positions: tPos, leafTex, isGreenhouse: false, media: 'soil', showHeatmap, heatGrid, stageOverride, onRegisterClick });
     placements.push({ crop: 'tomato', x: -11.9, yBase: openFieldHeight(-11.9, 1.0) + 0.21, z: 1.0 });
 
-    const cPos = buildFieldRidges([-3.6, -1.2, 1.2, 3.6], -7.5, 9.5, 0.70, true);
+    const cPos = buildFieldRidges([-3.6, -1.2, 1.2, 3.6], -7.5, 9.5, 0.70, true, 0.9);
     buildCropZone({ scene, crop: 'capsicum', twinData: cropsData.capsicum || twin, positions: cPos, leafTex, isGreenhouse: false, media: 'soil', showHeatmap, heatGrid, stageOverride, onRegisterClick });
     placements.push({ crop: 'capsicum', x: 0.0, yBase: openFieldHeight(0.0, 1.0) + 0.21, z: 1.0 });
 
-    const gPos = buildFieldRidges([8.3, 10.7, 13.1, 15.5], -7.5, 9.5, 0.62, false);
+    const gPos = buildFieldRidges([8.3, 10.7, 13.1, 15.5], -7.5, 9.5, 0.62, false, 0);
     buildCropZone({ scene, crop: 'gerbera', twinData: cropsData.gerbera || twin, positions: gPos, leafTex, isGreenhouse: false, media: 'soil', showHeatmap, heatGrid, stageOverride, onRegisterClick });
     placements.push({ crop: 'gerbera', x: 11.9, yBase: openFieldHeight(11.9, 1.0) + 0.21, z: 1.0 });
   } else {
-    const pos = buildFieldRidges([-12.5, -9.5, -6.5, -3.5, -0.5, 2.5, 5.5, 8.5, 11.5], -7.5, 9.5, 0.70, twin.crop !== 'gerbera');
+    const th = twin.crop === 'tomato' ? 1.55 : twin.crop === 'capsicum' ? 0.9 : 0;
+    const pos = buildFieldRidges([-12.5, -9.5, -6.5, -3.5, -0.5, 2.5, 5.5, 8.5, 11.5], -7.5, 9.5, 0.70, twin.crop !== 'gerbera', th);
     buildCropZone({ scene, crop: twin.crop, twinData: twin, positions: pos, leafTex, isGreenhouse: false, media: 'soil', showHeatmap, heatGrid, stageOverride, onRegisterClick });
     placements.push({ crop: twin.crop, x: 0.0, yBase: openFieldHeight(0.0, 1.0) + 0.21, z: 1.0 });
   }

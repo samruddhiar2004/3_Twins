@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0-pilot",
+  "system": "open_field",
+  "model_id": "dtmi:adt:tomato:OpenFieldTomato;1",
+  "twin_prefix": "tomof",
+  "base_temp_c": 10,
+  "reference_days": 150,
+  "total_kg_ha": [
+    200,
+    250,
+    250
+  ],
+  "basal_kg_ha": [
+    0,
+    187.5,
+    0
+  ],
+  "nutrient_segments": [
+    {
+      "start": 1,
+      "end": 10,
+      "kg_ha": [
+        20,
+        12.5,
+        25
+      ]
+    },
+    {
+      "start": 11,
+      "end": 40,
+      "kg_ha": [
+        80,
+        25,
+        100
+      ]
+    },
+    {
+      "start": 41,
+      "end": 70,
+      "kg_ha": [
+        60,
+        12.5,
+        75
+      ]
+    },
+    {
+      "start": 71,
+      "end": 150,
+      "kg_ha": [
+        40,
+        12.5,
+        50
+      ]
+    }
+  ],
+  "approval_required": true
+}
