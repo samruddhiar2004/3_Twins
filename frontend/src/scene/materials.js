@@ -279,6 +279,124 @@ export function createGerberaBloomGeometry(radius = 0.088, petals = 14) {
   return geo;
 }
 
+/** Generate repeating transparent fine wire-mesh insect-net texture for vents & sidewalls. */
+export function createInsectNetTexture() {
+  const c = document.createElement('canvas');
+  c.width = 64;
+  c.height = 64;
+  const g = c.getContext('2d');
+  g.clearRect(0, 0, 64, 64);
+  g.strokeStyle = 'rgba(226, 232, 240, 0.72)';
+  g.lineWidth = 1.5;
+  for (let i = 0; i < 64; i += 8) {
+    g.beginPath();
+    g.moveTo(i, 0);
+    g.lineTo(i, 64);
+    g.moveTo(0, i);
+    g.lineTo(64, i);
+    g.stroke();
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(22, 6);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+/** Generate noisy dark-brown cocopeat + white perlite speckle substrate texture. */
+export function createSubstrateTexture() {
+  const c = document.createElement('canvas');
+  c.width = 256;
+  c.height = 256;
+  const g = c.getContext('2d');
+  g.fillStyle = '#4a3121';
+  g.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 3200; i++) {
+    const x = (i * 89 + (i % 17) * 11) % 256;
+    const y = (i * 61 + (i % 29) * 7) % 256;
+    g.fillStyle = i % 11 === 0 ? '#f1f5f9' : i % 3 === 0 ? '#362215' : '#63432d';
+    g.fillRect(x, y, i % 11 === 0 ? 3 : 2, i % 11 === 0 ? 3 : 2);
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(4, 16);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+/** Smoothly graded open-field terrain height: flat laser-graded plot inside, gentle rolling hills outside. */
+export function openFieldPlateauHeight(x, z) {
+  const dx = Math.max(0, Math.abs(x) - 21.5);
+  const dz = Math.max(0, Math.abs(z + 2.0) - 17.5);
+  const dist = Math.hypot(dx, dz);
+  const blend = Math.min(1, dist / 14.0);
+  const smooth = blend * blend * (3 - 2 * blend);
+  return smooth * (0.55 * Math.sin(x * 0.08) * Math.cos(z * 0.07) + 0.35);
+}
+
+/** Seamless 512x512 Open-Field ground canvas blending surrounding lush pasture & central cultivated loam. */
+export function createOpenFieldTerrainTexture() {
+  const c = document.createElement('canvas');
+  c.width = 512;
+  c.height = 512;
+  const g = c.getContext('2d');
+  // Natural sunlit pasture surround
+  const grad = g.createRadialGradient(256, 256, 120, 256, 256, 360);
+  grad.addColorStop(0, '#8ba470');
+  grad.addColorStop(1, '#77915e');
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 512, 512);
+  for (let i = 0; i < 6000; i++) {
+    g.fillStyle = i % 2 === 0 ? 'rgba(105,134,76,0.22)' : 'rgba(155,178,120,0.18)';
+    g.fillRect((i * 101) % 512, (i * 173) % 512, 3, 3);
+  }
+  // Cultivated farmstead soil zone mapped to world [-22..22] x [-19..15] inside 115x95 plane
+  const x0 = ((256 - (22 / 115) * 512));
+  const y0 = ((256 - (19 / 95) * 512));
+  const w = (44 / 115) * 512;
+  const h = (34 / 95) * 512;
+  g.fillStyle = '#6b533e';
+  g.beginPath();
+  g.roundRect(x0, y0, w, h, 14);
+  g.fill();
+  for (let i = 0; i < 4500; i++) {
+    const sx = x0 + ((i * 73) % Math.floor(w));
+    const sy = y0 + ((i * 139) % Math.floor(h));
+    g.fillStyle = i % 3 === 0 ? 'rgba(72,54,38,0.45)' : 'rgba(128,100,74,0.3)';
+    g.fillRect(sx, sy, 2, 2);
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+/** Generate double-ring Gerbera bloom petals for lush multi-layered floral realism. */
+export function createDoubleRingFlowerGeometry(radius = 0.092, petals = 16) {
+  const shape = new THREE.Shape();
+  for (let i = 0; i < petals; i++) {
+    const a0 = (i / petals) * Math.PI * 2;
+    const aMid = ((i + 0.5) / petals) * Math.PI * 2;
+    const rBase = radius * 0.22;
+    const rTip = radius * (i % 2 === 0 ? 1.0 : 0.88);
+    const aL = aMid - (Math.PI / petals) * 0.52;
+    const aR = aMid + (Math.PI / petals) * 0.52;
+    if (i === 0) shape.moveTo(Math.cos(a0) * rBase, Math.sin(a0) * rBase);
+    else shape.lineTo(Math.cos(a0) * rBase, Math.sin(a0) * rBase);
+    shape.quadraticCurveTo(Math.cos(aL) * rTip * 0.72, Math.sin(aL) * rTip * 0.72, Math.cos(aMid) * rTip, Math.sin(aMid) * rTip);
+    shape.quadraticCurveTo(Math.cos(aR) * rTip * 0.72, Math.sin(aR) * rTip * 0.72, Math.cos(((i + 1) / petals) * Math.PI * 2) * rBase, Math.sin(((i + 1) / petals) * Math.PI * 2) * rBase);
+  }
+  shape.closePath();
+  const geo = new THREE.ShapeGeometry(shape, 4);
+  geo.rotateX(-Math.PI / 2);
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const d = Math.hypot(pos.getX(i), pos.getZ(i)) / radius;
+    pos.setY(i, 0.016 * d * d);
+  }
+  geo.computeVertexNormals();
+  return geo;
+}
+
 export function heatColor(norm) {
   const t = Math.max(0, Math.min(1, norm));
   const c = new THREE.Color();

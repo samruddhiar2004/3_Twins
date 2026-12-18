@@ -12,7 +12,7 @@ const GH_PRESETS = [
   { id: 'capsicum', label: 'Zone 2: Capsicum (Cocopeat)', pos: [1.5, 5.2, 12], target: [0, 1.2, 1.5] },
   { id: 'gerbera', label: 'Zone 3: Gerbera & NFT', pos: [14, 5.2, 12], target: [11.2, 0.9, 1.5] },
   { id: 'fertigation', label: 'Fertigation Room', pos: [-10.5, 6.2, -18], target: [-8.5, 1.6, -10.2] },
-  { id: 'solar', label: 'Solar & SCADA Room', pos: [13, 6.8, -20], target: [5.0, 1.8, -11.5] },
+  { id: 'solar', label: 'SCADA, Nursery & Solar', pos: [14, 6.8, -20], target: [8.5, 1.8, -11.0] },
   { id: 'cooling', label: 'Cooling Pads & Fans', pos: [-2, 6.2, 18], target: [-4, 2.0, 8.5] },
 ];
 
@@ -91,17 +91,25 @@ export default function Scene3D({
     controls.maxPolarAngle = Math.PI / 2 - 0.03;
     controls.target.set(...initPreset.target);
 
-    // Realistic daylight illumination & ambient occlusion feel
-    scene.add(new THREE.HemisphereLight(0xf8fafc, 0xcbd5e1, 1.15));
-    const sun = new THREE.DirectionalLight(0xfffbeb, 1.6);
-    sun.position.set(24, 34, 20);
+    // Daylight Studio Lighting: HemisphereLight + Shadow-Casting Sun + 3 Interior Bay Fill Lights
+    scene.add(new THREE.HemisphereLight(0xf8fafc, 0xd8dfd4, 1.35));
+    const sun = new THREE.DirectionalLight(0xfffbeb, 1.55);
+    sun.position.set(24, 36, 22);
     sun.castShadow = true;
     sun.shadow.mapSize.set(2048, 2048);
-    sun.shadow.camera.left = -28;
-    sun.shadow.camera.right = 28;
-    sun.shadow.camera.top = 28;
-    sun.shadow.camera.bottom = -28;
+    sun.shadow.camera.left = -30;
+    sun.shadow.camera.right = 30;
+    sun.shadow.camera.top = 30;
+    sun.shadow.camera.bottom = -30;
     scene.add(sun);
+
+    if (isGh) {
+      [-12.0, 0.0, 11.5].forEach((bx) => {
+        const bayFill = new THREE.PointLight(0xffffff, 0.65, 22);
+        bayFill.position.set(bx, 4.2, 1.5);
+        scene.add(bayFill);
+      });
+    }
 
     const clickable = [];
     const spinningParts = [];
